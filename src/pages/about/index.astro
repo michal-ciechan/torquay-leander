@@ -30,7 +30,7 @@ const base = import.meta.env.BASE_URL.replace(/\/$/, '');
     <p class="label">Awards &amp; Recognition</p>
     <div class="award-card">
       <a class="award-cert" href={`${base}/awards/sesw-club-of-the-year-2026-finalist.jpg`} target="_blank" rel="noopener" title="Open the certificate">
-        <img src={`${base}/awards/sesw-club-of-the-year-2026-finalist.jpg`} alt="Swim England South West Regional Awards certificate: Club of the Year, 29 November 2026, Finalist, Torquay Leander" width="900" height="1272" loading="lazy" />
+        <img src={`${base}/awards/sesw-club-of-the-year-2026-finalist.jpg`} alt="Swim England South West Regional Awards certificate: Club of the Year, 29 November 2026, Finalist, Torquay Leander" width="900" height="1272" loading="lazy" decoding="async" onload="this.classList.add('loaded')" />
       </a>
       <div class="award-body">
         <span class="award-pill">Finalist · 2026</span>
@@ -136,9 +136,24 @@ const base = import.meta.env.BASE_URL.replace(/\/$/, '');
     background: linear-gradient(135deg, #0b3a4a 0%, #0a0a0a 100%); color: #fff;
     border-radius: 18px; padding: 28px; max-width: 900px;
   }
-  .award-cert { display: block; border-radius: 8px; overflow: hidden; box-shadow: 0 10px 30px rgba(0,0,0,0.45); transition: transform 0.2s; }
+  /* Placeholder while the certificate loads: same shape (900x1272) and a teal like the certificate,
+     with a spinner; the image fades in over it, so nothing below moves. */
+  .award-cert {
+    display: block; position: relative; aspect-ratio: 900 / 1272; border-radius: 8px; overflow: hidden;
+    background: radial-gradient(circle at 70% 18%, rgba(56,189,248,0.35), transparent 45%), linear-gradient(160deg, #0e5a70 0%, #0b4357 55%, #083545 100%);
+    box-shadow: 0 10px 30px rgba(0,0,0,0.45); transition: transform 0.2s;
+  }
+  .award-cert::before {
+    content: ''; position: absolute; left: 50%; top: 50%; width: 30px; height: 30px; margin: -15px 0 0 -15px;
+    border: 3px solid rgba(255,255,255,0.25); border-top-color: #fff; border-radius: 50%;
+    animation: award-spin 0.9s linear infinite;
+  }
+  @keyframes award-spin { to { transform: rotate(360deg); } }
   .award-cert:hover { transform: translateY(-3px) rotate(-0.5deg); }
-  .award-cert img { display: block; width: 100%; height: auto; }
+  .award-cert img { position: relative; display: block; width: 100%; height: 100%; object-fit: cover; opacity: 0; transition: opacity 0.4s ease; }
+  .award-cert img.loaded { opacity: 1; }
+  .award-cert:has(img.loaded)::before { display: none; }
+  @media (prefers-reduced-motion: reduce) { .award-cert::before { animation: none; } .award-cert img { transition: none; } }
   .award-pill { display: inline-block; background: rgba(250,204,21,0.15); border: 1px solid rgba(250,204,21,0.5); color: #fde047; font-size: 0.7rem; font-weight: 800; letter-spacing: 1.5px; text-transform: uppercase; padding: 5px 12px; border-radius: 999px; margin-bottom: 12px; }
   .award-body h2 { font-size: clamp(1.3rem, 2.4vw, 1.7rem); font-weight: 900; letter-spacing: -0.5px; line-height: 1.2; margin-bottom: 12px; }
   .award-body p { color: rgba(255,255,255,0.72); font-size: 0.93rem; line-height: 1.7; margin: 0 0 10px; }
