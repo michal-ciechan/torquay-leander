@@ -95,6 +95,15 @@ nav {
   padding: 6px 14px; border-radius: 20px;
   margin-bottom: 24px;
 }
+/* Second badge (award) sits beside SwimMark and wraps under it on narrow screens. */
+.hero-badge + .hero-badge { margin-left: 8px; }
+.award-badge { background: rgba(250,204,21,0.14); border-color: rgba(250,204,21,0.45); color: #fde047; }
+@media (max-width: 600px) {
+  .hero-badge { margin-bottom: 10px; }
+  .hero-badge + .hero-badge { margin-left: 0; }
+  .award-badge { letter-spacing: 0.5px; font-size: 0.74rem; padding: 6px 12px; }
+  .hero-badge:last-of-type { margin-bottom: 22px; }
+}
 .hero h1 {
   /* 002 §2: headline sits just above the intro text size (1.1rem) — only a
      little bigger, uniform on every device. Larger versions at /samples/hero/. */
