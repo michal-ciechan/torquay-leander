@@ -24,15 +24,22 @@ export const breaks = [
 
 // kind: 'info' (a key date, session on), 'off' (no training), 'partial' (some sessions off)
 export const changes = [
+  { date: '2026-12-03', kind: 'info', what: 'Arena race suit fitting', why: 'Plainmoor Pool' },
+  { date: '2026-12-06', kind: 'info', what: 'Plymouth Christmas Meet', why: 'Plymouth Life Centre' },
+  { date: '2026-12-12', kind: 'info', what: 'Plymouth Christmas Meet', why: 'Plymouth Life Centre' },
+  { date: '2026-12-13', kind: 'info', what: 'Plymouth Christmas Meet', why: 'Plymouth Life Centre' },
   { date: '2026-12-19', kind: 'info', what: 'Last training session', why: 'Before Christmas' },
-  { date: '2026-12-27', kind: 'info', what: 'Plymouth Life Centre', why: 'Training 8:00–10:00am' },
+  { date: '2026-12-27', kind: 'info', what: 'Long course training', why: 'Plymouth Life Centre, 8:00–10:00am' },
   { date: '2027-01-04', kind: 'info', what: 'First session back', why: 'Normal timetable resumes' },
   { date: '2027-01-09', kind: 'off', what: 'No training', why: 'Relays on Sunday' },
-  { date: '2027-01-15', kind: 'off', what: 'No training at all', why: 'Club Champs Presentation Night' },
+  { date: '2027-01-10', kind: 'info', what: 'Devon ASA Relays', why: 'Plymouth Life Centre' },
+  { date: '2027-01-15', kind: 'off', what: 'No training at all', why: 'Club Champs Presentation Night at Arena Torquay, all welcome' },
   { date: '2027-01-22', kind: 'partial', what: 'No training 7–8pm', why: 'Counties', note: 'Development (6–7pm) runs as normal' },
-  { date: '2027-01-23', kind: 'off', what: 'No training', why: 'Counties' },
+  { date: '2027-01-23', kind: 'off', what: 'No training', why: 'Devon Counties, Plymouth Life Centre' },
+  { date: '2027-01-24', kind: 'info', what: 'Devon Counties', why: 'Plymouth Life Centre' },
   { date: '2027-01-29', kind: 'partial', what: 'No training 7–8pm', why: 'Counties', note: 'Development (6–7pm) runs as normal' },
-  { date: '2027-01-30', kind: 'off', what: 'No training', why: 'Counties' },
+  { date: '2027-01-30', kind: 'off', what: 'No training', why: 'Devon Counties, Plymouth Life Centre' },
+  { date: '2027-01-31', kind: 'info', what: 'Devon Counties', why: 'Plymouth Life Centre' },
   { date: '2027-02-05', kind: 'partial', what: 'No training 7–8pm', why: 'Counties', note: 'Development (6–7pm) runs as normal' },
   { date: '2027-02-06', kind: 'off', what: 'No training', why: 'Counties' },
 ];
