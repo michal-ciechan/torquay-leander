@@ -139,6 +139,20 @@ const mind = categories.find((c) => c.key === 'mind');
           </a>
         </div>
       </div>
+
+      <div class="officer-card">
+        <div class="officer-avatar">
+          <svg xmlns="http://www.w3.org/2000/svg" width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg>
+        </div>
+        <div class="officer-body">
+          <span class="officer-role">Assistant Welfare Officer</span>
+          <h3>Stacey Margetts</h3>
+          <a class="officer-contact" href="tel:07533086200">
+            <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07A19.5 19.5 0 0 1 4.69 12a19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 3.6 1.28h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L7.91 8.86a16 16 0 0 0 6.07 6.07l.95-.95a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+            07533 086200
+          </a>
+        </div>
+      </div>
     </div>
   </div>
 </section>
@@ -365,7 +379,7 @@ const mind = categories.find((c) => c.key === 'mind');
 
   .welfare-section { background: var(--red-light); padding: 80px 5vw; }
   .welfare-section h2 { font-size: clamp(1.6rem, 3vw, 2.2rem); font-weight: 800; letter-spacing: -0.5px; margin-bottom: 14px; }
-  .officer-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 24px; margin-top: 40px; }
+  .officer-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 24px; margin-top: 40px; }
   .officer-card {
     background: #fff; border: 1.5px solid var(--border); border-radius: 16px;
     padding: 28px 24px; display: flex; gap: 20px; align-items: flex-start;

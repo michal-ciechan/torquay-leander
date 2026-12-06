@@ -23,32 +23,43 @@ const fbEmbed = `https://www.facebook.com/plugins/page.php?href=${encodeURICompo
         <svg width="12" height="12" viewBox="0 0 24 24" fill="currentColor"><circle cx="12" cy="12" r="12"/></svg>
         SwimMark Registered Club
       </a>
-      <a class="hero-badge award-badge" href={`${base}/about/#awards`} title="One of three finalists from the 131 clubs in the Swim England South West region">
+      <a class="hero-badge award-badge" href={`${base}/about/#awards`} title="Swim England South West Club of the Year: finalist in 2025 and 2026">
         <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M6 9H4.5a2.5 2.5 0 0 1 0-5H6"/><path d="M18 9h1.5a2.5 2.5 0 0 0 0-5H18"/><path d="M4 22h16"/><path d="M10 14.66V17c0 .55-.47.98-.97 1.21C7.85 18.75 7 20.24 7 22"/><path d="M14 14.66V17c0 .55.47.98.97 1.21C16.15 18.75 17 20.24 17 22"/><path d="M18 2H6v7a6 6 0 0 0 12 0V2Z"/></svg>
-        SW Club of the Year 2026 · Finalist
+        SW Club of the Year · 2025 &amp; 2026 Finalist
       </a>
       <h1>Building Confidence, Fitness &amp; <em>Champions</em> in the Water</h1>
       <p>Torquay Leander Swimming Club — one of Devon's leading competitive swimming clubs, based in the beautiful coastal town of Torquay.</p>
       <div class="hero-btns">
-        <a href="#about" class="btn-primary">About the Club</a>
+        <a href={`${base}/about/`} class="btn-primary">About the Club</a>
         <a href="#contact" class="btn-outline">Get in Touch</a>
       </div>
+    </div>
+    <div class="hero-welcome" id="about">
+      <p class="hero-welcome-label">Welcome to Torquay Leander Swimming Club</p>
+      <p>Founded with a passion for swimming excellence and community spirit, Torquay Leander Swimming Club is one of Devon's leading competitive swimming clubs. Based in the beautiful coastal town of Torquay, we provide a supportive and inspiring environment for swimmers to reach their potential.</p>
+      <p>We coach swimming from swimmers stage 5 upwards, continuing to develop confidence, refine technique, stamina and performance to not only county but also regional and national level.</p>
+      <p>Our experienced coaching team is dedicated to helping every swimmer reach their full potential through structured training, skill development, and a positive team culture.</p>
     </div>
     <svg class="hero-wave" viewBox="0 0 1440 80" fill="none" xmlns="http://www.w3.org/2000/svg">
       <path d="M0,40 C360,80 1080,0 1440,40 L1440,80 L0,80 Z" fill="#dc2626"/>
     </svg>
   </section>
 
-  <!-- WELCOME + UPCOMING MEETS SIDEBAR -->
-  <section class="welcome" id="about">
+  <!-- THE TORQUAY LEANDER DIFFERENCE + FACEBOOK NEWS -->
+  <section class="welcome difference" id="difference">
     <div class="welcome-meets-grid">
       <div>
-        <p class="section-label">Welcome to Torquay Leander Swimming Club</p>
-        <div class="welcome-body">
-          <p>Founded with a passion for swimming excellence and community spirit, Torquay Leander Swimming Club is one of Devon's leading competitive swimming clubs. Based in the beautiful coastal town of Torquay, we provide a supportive and inspiring environment for swimmers to reach their potential.</p>
-          <p>We coach swimming from swimmers stage 5 upwards, continuing to develop confidence, refine technique, stamina and performance to not only county but also regional and national level.</p>
-          <p>Our experienced coaching team is dedicated to helping every swimmer reach their full potential through structured training, skill development, and a positive team culture.</p>
-        </div>
+        <p class="section-label">The Torquay Leander Difference</p>
+        <ul class="difference-list">
+          <li><span class="diff-check"><i data-lucide="check-circle"></i></span><span>No minimum requirements for hours of training to be selected for squads</span></li>
+          <li><span class="diff-check"><i data-lucide="check-circle"></i></span><span>We understand life is busy! Swim the hours you have available across sessions throughout the week. Our competing swimmers are chosen on merit, ability and attitude — not the number of hours you commit to swim.</span></li>
+          <li><span class="diff-check"><i data-lucide="check-circle"></i></span><span>Professional qualified coaching for every training session</span></li>
+          <li><span class="diff-check"><i data-lucide="check-circle"></i></span><span>Specific annual training plan built around our Gala program. Every session is designed with the next gala in mind ensuring optimal training volume and intensity.</span></li>
+          <li><span class="diff-check"><i data-lucide="check-circle"></i></span><span>Competitive squad pathway from learn-to-race in our Development Squad, Junior Squad and through to elite swimmers in our Senior Squad</span></li>
+          <li><span class="diff-check"><i data-lucide="check-circle"></i></span><span>Friendly, inclusive, and family-focused atmosphere with high membership retention across all age groups</span></li>
+          <li><span class="diff-check"><i data-lucide="check-circle"></i></span><span>Opportunities to compete locally, regionally, and nationally</span></li>
+          <li><span class="diff-check"><i data-lucide="check-circle"></i></span><span>Focus on fitness, discipline, teamwork, and personal development</span></li>
+        </ul>
       </div>
       <aside class="meets-aside">
         <div class="meets-head">
@@ -68,25 +79,9 @@ const fbEmbed = `https://www.facebook.com/plugins/page.php?href=${encodeURICompo
             title="Torquay Leander on Facebook"
             loading="lazy"></iframe>
         </div>
-        <a class="meets-more" href={`${base}/competitions/`}>Competitions</a>
+        <a class="meets-more" href={fbPage} target="_blank" rel="noopener">Latest News</a>
+        <p class="fb-fallback">Feed not loading? Some browsers block Facebook; Latest News opens our page directly.</p>
       </aside>
-    </div>
-  </section>
-
-  <!-- THE TORQUAY LEANDER DIFFERENCE -->
-  <section class="difference" id="difference">
-    <div class="difference-inner">
-      <p class="section-label">The Torquay Leander Difference</p>
-      <ul class="difference-list">
-        <li><span class="diff-check"><i data-lucide="check-circle"></i></span><span>No minimum requirements for hours of training to be selected for squads</span></li>
-        <li><span class="diff-check"><i data-lucide="check-circle"></i></span><span>We understand life is busy! Swim the hours you have available across sessions throughout the week. Our competing swimmers are chosen on merit, ability and attitude — not the number of hours you commit to swim.</span></li>
-        <li><span class="diff-check"><i data-lucide="check-circle"></i></span><span>Professional qualified coaching for every training session</span></li>
-        <li><span class="diff-check"><i data-lucide="check-circle"></i></span><span>Specific annual training plan built around our Gala program. Every session is designed with the next gala in mind ensuring optimal training volume and intensity.</span></li>
-        <li><span class="diff-check"><i data-lucide="check-circle"></i></span><span>Competitive squad pathway from learn-to-race in our Development Squad, Junior Squad and through to elite swimmers in our Senior Squad</span></li>
-        <li><span class="diff-check"><i data-lucide="check-circle"></i></span><span>Friendly, inclusive, and family-focused atmosphere with high membership retention across all age groups</span></li>
-        <li><span class="diff-check"><i data-lucide="check-circle"></i></span><span>Opportunities to compete locally, regionally, and nationally</span></li>
-        <li><span class="diff-check"><i data-lucide="check-circle"></i></span><span>Focus on fitness, discipline, teamwork, and personal development</span></li>
-      </ul>
     </div>
   </section>
 
@@ -230,6 +225,9 @@ const fbEmbed = `https://www.facebook.com/plugins/page.php?href=${encodeURICompo
   .meets-head h3 { font-size: 1.05rem; font-weight: 900; color: var(--text); letter-spacing: -0.3px; margin: 0; }
   .fb-feed { display: flex; justify-content: center; margin-bottom: 16px; }
   .fb-feed iframe { width: 100%; max-width: 500px; }
+  /* Browsers that block Facebook (tracking protection, third-party cookies) leave the embed spinning. */
+  .fb-fallback { margin: 10px 22px 0; text-align: center; color: #6b7280; font-size: 0.8rem; line-height: 1.5; }
+  .welcome-meets-grid .difference-list { margin-top: 24px; }
   .meets-more {
     display: block; text-align: center; background: var(--black); color: #fff;
     text-decoration: none; font-weight: 700; font-size: 0.85rem;
