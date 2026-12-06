@@ -38,10 +38,11 @@ const logo = `${base}/logo-nav.png`;
       <li class="has-drop" x-data="{ open: false, t: null }" @mouseenter="clearTimeout(t); open = true" @mouseleave="t = setTimeout(() => open = false, 150)">
         <a href={`${base}/competitions/`}>Competitions</a>
         <ul class="drop" x-show="open" x-cloak @mouseenter="clearTimeout(t); open = true" @mouseleave="t = setTimeout(() => open = false, 150)">
-          <li><a href={`${base}/competitions/`}>Upcoming Meets</a></li>
+          <li><a href={`${base}/competitions/#gala-programme`}>Gala Programme</a></li>
           <li><a href={`${base}/competitions/club-championships/`}>Club Championships</a></li>
           <li><a href={`${base}/competitions/ribbon-gala/`}>Ribbon Gala</a></li>
           <li><a href={`${base}/competitions/devon-times/`}>Devon Qualifying Times</a></li>
+          <li><a href={`${base}/competitions/regional-times/`}>Regional Qualifying Times</a></li>
           <li><a href={`${base}/competitions/competition-guide/`}>Competition Guide</a></li>
         </ul>
       </li>
@@ -97,10 +98,11 @@ const logo = `${base}/logo-nav.png`;
     </div>
     <div class="mob-group">
       <span class="mob-label">Competitions</span>
-      <a href={`${base}/competitions/`}>Upcoming Meets</a>
+      <a href={`${base}/competitions/#gala-programme`}>Gala Programme</a>
       <a href={`${base}/competitions/club-championships/`}>Club Championships</a>
       <a href={`${base}/competitions/ribbon-gala/`}>Ribbon Gala</a>
       <a href={`${base}/competitions/devon-times/`}>Devon Qualifying Times</a>
+      <a href={`${base}/competitions/regional-times/`}>Regional Qualifying Times</a>
       <a href={`${base}/competitions/competition-guide/`}>Competition Guide</a>
     </div>
     <div class="mob-group">

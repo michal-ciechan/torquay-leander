@@ -1,0 +1,4729 @@
+{
+ "source": "2027 Regional Championship Qualifying Times South West.pdf",
+ "window": {
+  "from": "2026-06-01",
+  "to": "2027-04-06"
+ },
+ "ageBands": [
+  "11/12",
+  "13",
+  "14",
+  "15",
+  "16",
+  "17",
+  "18+"
+ ],
+ "events": [
+  {
+   "name": "50m Freestyle",
+   "distance": 50,
+   "stroke": "Freestyle",
+   "courses": [
+    {
+     "course": "25m",
+     "male": [
+      {
+       "cqt": {
+        "time": "32.90",
+        "seconds": 32.9
+       },
+       "qt": {
+        "time": "32.40",
+        "seconds": 32.4
+       }
+      },
+      {
+       "cqt": {
+        "time": "31.00",
+        "seconds": 31.0
+       },
+       "qt": {
+        "time": "30.60",
+        "seconds": 30.6
+       }
+      },
+      {
+       "cqt": {
+        "time": "28.30",
+        "seconds": 28.3
+       },
+       "qt": {
+        "time": "28.20",
+        "seconds": 28.2
+       }
+      },
+      {
+       "cqt": {
+        "time": "27.00",
+        "seconds": 27.0
+       },
+       "qt": {
+        "time": "26.60",
+        "seconds": 26.6
+       }
+      },
+      {
+       "cqt": {
+        "time": "26.20",
+        "seconds": 26.2
+       },
+       "qt": {
+        "time": "25.80",
+        "seconds": 25.8
+       }
+      },
+      {
+       "cqt": {
+        "time": "25.50",
+        "seconds": 25.5
+       },
+       "qt": {
+        "time": "25.00",
+        "seconds": 25.0
+       }
+      },
+      {
+       "cqt": {
+        "time": "24.70",
+        "seconds": 24.7
+       },
+       "qt": {
+        "time": "24.50",
+        "seconds": 24.5
+       }
+      }
+     ],
+     "female": [
+      {
+       "cqt": {
+        "time": "32.70",
+        "seconds": 32.7
+       },
+       "qt": {
+        "time": "32.30",
+        "seconds": 32.3
+       }
+      },
+      {
+       "cqt": {
+        "time": "31.00",
+        "seconds": 31.0
+       },
+       "qt": {
+        "time": "30.70",
+        "seconds": 30.7
+       }
+      },
+      {
+       "cqt": {
+        "time": "29.50",
+        "seconds": 29.5
+       },
+       "qt": {
+        "time": "29.40",
+        "seconds": 29.4
+       }
+      },
+      {
+       "cqt": {
+        "time": "29.00",
+        "seconds": 29.0
+       },
+       "qt": {
+        "time": "28.80",
+        "seconds": 28.8
+       }
+      },
+      {
+       "cqt": {
+        "time": "28.40",
+        "seconds": 28.4
+       },
+       "qt": {
+        "time": "28.20",
+        "seconds": 28.2
+       }
+      },
+      {
+       "cqt": {
+        "time": "28.00",
+        "seconds": 28.0
+       },
+       "qt": {
+        "time": "27.50",
+        "seconds": 27.5
+       }
+      },
+      {
+       "cqt": {
+        "time": "27.90",
+        "seconds": 27.9
+       },
+       "qt": {
+        "time": "27.80",
+        "seconds": 27.8
+       }
+      }
+     ]
+    },
+    {
+     "course": "50m",
+     "male": [
+      {
+       "cqt": {
+        "time": "33.50",
+        "seconds": 33.5
+       },
+       "qt": {
+        "time": "33.00",
+        "seconds": 33.0
+       }
+      },
+      {
+       "cqt": {
+        "time": "31.70",
+        "seconds": 31.7
+       },
+       "qt": {
+        "time": "31.30",
+        "seconds": 31.3
+       }
+      },
+      {
+       "cqt": {
+        "time": "29.00",
+        "seconds": 29.0
+       },
+       "qt": {
+        "time": "28.90",
+        "seconds": 28.9
+       }
+      },
+      {
+       "cqt": {
+        "time": "27.80",
+        "seconds": 27.8
+       },
+       "qt": {
+        "time": "27.40",
+        "seconds": 27.4
+       }
+      },
+      {
+       "cqt": {
+        "time": "27.00",
+        "seconds": 27.0
+       },
+       "qt": {
+        "time": "26.60",
+        "seconds": 26.6
+       }
+      },
+      {
+       "cqt": {
+        "time": "26.30",
+        "seconds": 26.3
+       },
+       "qt": {
+        "time": "25.80",
+        "seconds": 25.8
+       }
+      },
+      {
+       "cqt": {
+        "time": "25.50",
+        "seconds": 25.5
+       },
+       "qt": {
+        "time": "25.30",
+        "seconds": 25.3
+       }
+      }
+     ],
+     "female": [
+      {
+       "cqt": {
+        "time": "33.30",
+        "seconds": 33.3
+       },
+       "qt": {
+        "time": "32.90",
+        "seconds": 32.9
+       }
+      },
+      {
+       "cqt": {
+        "time": "31.70",
+        "seconds": 31.7
+       },
+       "qt": {
+        "time": "31.40",
+        "seconds": 31.4
+       }
+      },
+      {
+       "cqt": {
+        "time": "30.20",
+        "seconds": 30.2
+       },
+       "qt": {
+        "time": "30.10",
+        "seconds": 30.1
+       }
+      },
+      {
+       "cqt": {
+        "time": "29.70",
+        "seconds": 29.7
+       },
+       "qt": {
+        "time": "29.50",
+        "seconds": 29.5
+       }
+      },
+      {
+       "cqt": {
+        "time": "29.10",
+        "seconds": 29.1
+       },
+       "qt": {
+        "time": "28.90",
+        "seconds": 28.9
+       }
+      },
+      {
+       "cqt": {
+        "time": "28.70",
+        "seconds": 28.7
+       },
+       "qt": {
+        "time": "28.20",
+        "seconds": 28.2
+       }
+      },
+      {
+       "cqt": {
+        "time": "28.60",
+        "seconds": 28.6
+       },
+       "qt": {
+        "time": "28.50",
+        "seconds": 28.5
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "100m Freestyle",
+   "distance": 100,
+   "stroke": "Freestyle",
+   "courses": [
+    {
+     "course": "25m",
+     "male": [
+      {
+       "cqt": {
+        "time": "1:12.80",
+        "seconds": 72.8
+       },
+       "qt": {
+        "time": "1:11.90",
+        "seconds": 71.9
+       }
+      },
+      {
+       "cqt": {
+        "time": "1:08.60",
+        "seconds": 68.6
+       },
+       "qt": {
+        "time": "1:08.00",
+        "seconds": 68.0
+       }
+      },
+      {
+       "cqt": {
+        "time": "1:02.70",
+        "seconds": 62.7
+       },
+       "qt": {
+        "time": "1:01.80",
+        "seconds": 61.8
+       }
+      },
+      {
+       "cqt": {
+        "time": "59.10",
+        "seconds": 59.1
+       },
+       "qt": {
+        "time": "58.90",
+        "seconds": 58.9
+       }
+      },
+      {
+       "cqt": {
+        "time": "56.60",
+        "seconds": 56.6
+       },
+       "qt": {
+        "time": "56.00",
+        "seconds": 56.0
+       }
+      },
+      {
+       "cqt": {
+        "time": "55.20",
+        "seconds": 55.2
+       },
+       "qt": {
+        "time": "54.10",
+        "seconds": 54.1
+       }
+      },
+      {
+       "cqt": {
+        "time": "54.00",
+        "seconds": 54.0
+       },
+       "qt": {
+        "time": "53.00",
+        "seconds": 53.0
+       }
+      }
+     ],
+     "female": [
+      {
+       "cqt": {
+        "time": "1:13.30",
+        "seconds": 73.3
+       },
+       "qt": {
+        "time": "1:12.40",
+        "seconds": 72.4
+       }
+      },
+      {
+       "cqt": {
+        "time": "1:08.30",
+        "seconds": 68.3
+       },
+       "qt": {
+        "time": "1:07.80",
+        "seconds": 67.8
+       }
+      },
+      {
+       "cqt": {
+        "time": "1:05.30",
+        "seconds": 65.3
+       },
+       "qt": {
+        "time": "1:04.20",
+        "seconds": 64.2
+       }
+      },
+      {
+       "cqt": {
+        "time": "1:03.20",
+        "seconds": 63.2
+       },
+       "qt": {
+        "time": "1:02.50",
+        "seconds": 62.5
+       }
+      },
+      {
+       "cqt": {
+        "time": "1:02.30",
+        "seconds": 62.3
+       },
+       "qt": {
+        "time": "1:01.60",
+        "seconds": 61.6
+       }
+      },
+      {
+       "cqt": {
+        "time": "1:00.50",
+        "seconds": 60.5
+       },
+       "qt": {
+        "time": "1:00.00",
+        "seconds": 60.0
+       }
+      },
+      {
+       "cqt": {
+        "time": "1:00.00",
+        "seconds": 60.0
+       },
+       "qt": {
+        "time": "59.50",
+        "seconds": 59.5
+       }
+      }
+     ]
+    },
+    {
+     "course": "50m",
+     "male": [
+      {
+       "cqt": {
+        "time": "1:13.90",
+        "seconds": 73.9
+       },
+       "qt": {
+        "time": "1:13.10",
+        "seconds": 73.1
+       }
+      },
+      {
+       "cqt": {
+        "time": "1:09.80",
+        "seconds": 69.8
+       },
+       "qt": {
+        "time": "1:09.20",
+        "seconds": 69.2
+       }
+      },
+      {
+       "cqt": {
+        "time": "1:04.00",
+        "seconds": 64.0
+       },
+       "qt": {
+        "time": "1:03.10",
+        "seconds": 63.1
+       }
+      },
+      {
+       "cqt": {
+        "time": "1:00.50",
+        "seconds": 60.5
+       },
+       "qt": {
+        "time": "1:00.30",
+        "seconds": 60.3
+       }
+      },
+      {
+       "cqt": {
+        "time": "58.10",
+        "seconds": 58.1
+       },
+       "qt": {
+        "time": "57.50",
+        "seconds": 57.5
+       }
+      },
+      {
+       "cqt": {
+        "time": "56.70",
+        "seconds": 56.7
+       },
+       "qt": {
+        "time": "55.60",
+        "seconds": 55.6
+       }
+      },
+      {
+       "cqt": {
+        "time": "55.50",
+        "seconds": 55.5
+       },
+       "qt": {
+        "time": "54.50",
+        "seconds": 54.5
+       }
+      }
+     ],
+     "female": [
+      {
+       "cqt": {
+        "time": "1:14.40",
+        "seconds": 74.4
+       },
+       "qt": {
+        "time": "1:13.50",
+        "seconds": 73.5
+       }
+      },
+      {
+       "cqt": {
+        "time": "1:09.50",
+        "seconds": 69.5
+       },
+       "qt": {
+        "time": "1:09.00",
+        "seconds": 69.0
+       }
+      },
+      {
+       "cqt": {
+        "time": "1:06.60",
+        "seconds": 66.6
+       },
+       "qt": {
+        "time": "1:05.50",
+        "seconds": 65.5
+       }
+      },
+      {
+       "cqt": {
+        "time": "1:04.50",
+        "seconds": 64.5
+       },
+       "qt": {
+        "time": "1:03.80",
+        "seconds": 63.8
+       }
+      },
+      {
+       "cqt": {
+        "time": "1:03.60",
+        "seconds": 63.6
+       },
+       "qt": {
+        "time": "1:02.90",
+        "seconds": 62.9
+       }
+      },
+      {
+       "cqt": {
+        "time": "1:01.90",
+        "seconds": 61.9
+       },
+       "qt": {
+        "time": "1:01.40",
+        "seconds": 61.4
+       }
+      },
+      {
+       "cqt": {
+        "time": "1:01.40",
+        "seconds": 61.4
+       },
+       "qt": {
+        "time": "1:00.90",
+        "seconds": 60.9
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "200m Freestyle",
+   "distance": 200,
+   "stroke": "Freestyle",
+   "courses": [
+    {
+     "course": "25m",
+     "male": [
+      {
+       "cqt": {
+        "time": "2:37.00",
+        "seconds": 157.0
+       },
+       "qt": {
+        "time": "2:34.20",
+        "seconds": 154.2
+       }
+      },
+      {
+       "cqt": {
+        "time": "2:31.90",
+        "seconds": 151.9
+       },
+       "qt": {
+        "time": "2:27.60",
+        "seconds": 147.6
+       }
+      },
+      {
+       "cqt": {
+        "time": "2:16.60",
+        "seconds": 136.6
+       },
+       "qt": {
+        "time": "2:14.70",
+        "seconds": 134.7
+       }
+      },
+      {
+       "cqt": {
+        "time": "2:10.60",
+        "seconds": 130.6
+       },
+       "qt": {
+        "time": "2:07.50",
+        "seconds": 127.5
+       }
+      },
+      {
+       "cqt": {
+        "time": "2:04.70",
+        "seconds": 124.7
+       },
+       "qt": {
+        "time": "2:01.00",
+        "seconds": 121.0
+       }
+      },
+      {
+       "cqt": {
+        "time": "2:01.60",
+        "seconds": 121.6
+       },
+       "qt": {
+        "time": "1:59.60",
+        "seconds": 119.6
+       }
+      },
+      {
+       "cqt": {
+        "time": "1:58.40",
+        "seconds": 118.4
+       },
+       "qt": {
+        "time": "1:55.50",
+        "seconds": 115.5
+       }
+      }
+     ],
+     "female": [
+      {
+       "cqt": {
+        "time": "2:38.50",
+        "seconds": 158.5
+       },
+       "qt": {
+        "time": "2:36.30",
+        "seconds": 156.3
+       }
+      },
+      {
+       "cqt": {
+        "time": "2:29.20",
+        "seconds": 149.2
+       },
+       "qt": {
+        "time": "2:28.00",
+        "seconds": 148.0
+       }
+      },
+      {
+       "cqt": {
+        "time": "2:22.20",
+        "seconds": 142.2
+       },
+       "qt": {
+        "time": "2:21.00",
+        "seconds": 141.0
+       }
+      },
+      {
+       "cqt": {
+        "time": "2:18.00",
+        "seconds": 138.0
+       },
+       "qt": {
+        "time": "2:16.10",
+        "seconds": 136.1
+       }
+      },
+      {
+       "cqt": {
+        "time": "2:14.90",
+        "seconds": 134.9
+       },
+       "qt": {
+        "time": "2:13.20",
+        "seconds": 133.2
+       }
+      },
+      {
+       "cqt": {
+        "time": "2:10.10",
+        "seconds": 130.1
+       },
+       "qt": {
+        "time": "2:07.70",
+        "seconds": 127.7
+       }
+      },
+      {
+       "cqt": {
+        "time": "2:10.10",
+        "seconds": 130.1
+       },
+       "qt": {
+        "time": "2:07.70",
+        "seconds": 127.7
+       }
+      }
+     ]
+    },
+    {
+     "course": "50m",
+     "male": [
+      {
+       "cqt": {
+        "time": "2:39.20",
+        "seconds": 159.2
+       },
+       "qt": {
+        "time": "2:36.40",
+        "seconds": 156.4
+       }
+      },
+      {
+       "cqt": {
+        "time": "2:34.20",
+        "seconds": 154.2
+       },
+       "qt": {
+        "time": "2:29.90",
+        "seconds": 149.9
+       }
+      },
+      {
+       "cqt": {
+        "time": "2:19.10",
+        "seconds": 139.1
+       },
+       "qt": {
+        "time": "2:17.30",
+        "seconds": 137.3
+       }
+      },
+      {
+       "cqt": {
+        "time": "2:13.20",
+        "seconds": 133.2
+       },
+       "qt": {
+        "time": "2:10.20",
+        "seconds": 130.2
+       }
+      },
+      {
+       "cqt": {
+        "time": "2:07.40",
+        "seconds": 127.4
+       },
+       "qt": {
+        "time": "2:03.80",
+        "seconds": 123.8
+       }
+      },
+      {
+       "cqt": {
+        "time": "2:04.40",
+        "seconds": 124.4
+       },
+       "qt": {
+        "time": "2:02.50",
+        "seconds": 122.5
+       }
+      },
+      {
+       "cqt": {
+        "time": "2:01.30",
+        "seconds": 121.3
+       },
+       "qt": {
+        "time": "1:58.50",
+        "seconds": 118.5
+       }
+      }
+     ],
+     "female": [
+      {
+       "cqt": {
+        "time": "2:40.70",
+        "seconds": 160.7
+       },
+       "qt": {
+        "time": "2:38.50",
+        "seconds": 158.5
+       }
+      },
+      {
+       "cqt": {
+        "time": "2:31.50",
+        "seconds": 151.5
+       },
+       "qt": {
+        "time": "2:30.30",
+        "seconds": 150.3
+       }
+      },
+      {
+       "cqt": {
+        "time": "2:24.60",
+        "seconds": 144.6
+       },
+       "qt": {
+        "time": "2:23.40",
+        "seconds": 143.4
+       }
+      },
+      {
+       "cqt": {
+        "time": "2:20.50",
+        "seconds": 140.5
+       },
+       "qt": {
+        "time": "2:18.60",
+        "seconds": 138.6
+       }
+      },
+      {
+       "cqt": {
+        "time": "2:17.40",
+        "seconds": 137.4
+       },
+       "qt": {
+        "time": "2:15.80",
+        "seconds": 135.8
+       }
+      },
+      {
+       "cqt": {
+        "time": "2:12.70",
+        "seconds": 132.7
+       },
+       "qt": {
+        "time": "2:10.40",
+        "seconds": 130.4
+       }
+      },
+      {
+       "cqt": {
+        "time": "2:12.70",
+        "seconds": 132.7
+       },
+       "qt": {
+        "time": "2:10.40",
+        "seconds": 130.4
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "400m Freestyle",
+   "distance": 400,
+   "stroke": "Freestyle",
+   "courses": [
+    {
+     "course": "25m",
+     "male": [
+      {
+       "cqt": {
+        "time": "5:33.00",
+        "seconds": 333.0
+       },
+       "qt": {
+        "time": "5:29.50",
+        "seconds": 329.5
+       }
+      },
+      {
+       "cqt": {
+        "time": "5:12.00",
+        "seconds": 312.0
+       },
+       "qt": {
+        "time": "5:07.00",
+        "seconds": 307.0
+       }
+      },
+      {
+       "cqt": {
+        "time": "4:49.50",
+        "seconds": 289.5
+       },
+       "qt": {
+        "time": "4:47.00",
+        "seconds": 287.0
+       }
+      },
+      {
+       "cqt": {
+        "time": "4:38.00",
+        "seconds": 278.0
+       },
+       "qt": {
+        "time": "4:32.80",
+        "seconds": 272.8
+       }
+      },
+      {
+       "cqt": {
+        "time": "4:28.00",
+        "seconds": 268.0
+       },
+       "qt": {
+        "time": "4:23.20",
+        "seconds": 263.2
+       }
+      },
+      {
+       "cqt": {
+        "time": "4:21.40",
+        "seconds": 261.4
+       },
+       "qt": {
+        "time": "4:19.80",
+        "seconds": 259.8
+       }
+      },
+      {
+       "cqt": {
+        "time": "4:17.00",
+        "seconds": 257.0
+       },
+       "qt": {
+        "time": "4:13.50",
+        "seconds": 253.5
+       }
+      }
+     ],
+     "female": [
+      {
+       "cqt": {
+        "time": "5:33.00",
+        "seconds": 333.0
+       },
+       "qt": {
+        "time": "5:29.50",
+        "seconds": 329.5
+       }
+      },
+      {
+       "cqt": {
+        "time": "5:15.00",
+        "seconds": 315.0
+       },
+       "qt": {
+        "time": "5:10.00",
+        "seconds": 310.0
+       }
+      },
+      {
+       "cqt": {
+        "time": "4:58.70",
+        "seconds": 298.7
+       },
+       "qt": {
+        "time": "4:55.50",
+        "seconds": 295.5
+       }
+      },
+      {
+       "cqt": {
+        "time": "4:51.00",
+        "seconds": 291.0
+       },
+       "qt": {
+        "time": "4:48.60",
+        "seconds": 288.6
+       }
+      },
+      {
+       "cqt": {
+        "time": "4:46.00",
+        "seconds": 286.0
+       },
+       "qt": {
+        "time": "4:42.90",
+        "seconds": 282.9
+       }
+      },
+      {
+       "cqt": {
+        "time": "4:39.00",
+        "seconds": 279.0
+       },
+       "qt": {
+        "time": "4:32.90",
+        "seconds": 272.9
+       }
+      },
+      {
+       "cqt": {
+        "time": "4:39.00",
+        "seconds": 279.0
+       },
+       "qt": {
+        "time": "4:32.90",
+        "seconds": 272.9
+       }
+      }
+     ]
+    },
+    {
+     "course": "50m",
+     "male": [
+      {
+       "cqt": {
+        "time": "5:37.20",
+        "seconds": 337.2
+       },
+       "qt": {
+        "time": "5:33.70",
+        "seconds": 333.7
+       }
+      },
+      {
+       "cqt": {
+        "time": "5:16.50",
+        "seconds": 316.5
+       },
+       "qt": {
+        "time": "5:11.50",
+        "seconds": 311.5
+       }
+      },
+      {
+       "cqt": {
+        "time": "4:54.30",
+        "seconds": 294.3
+       },
+       "qt": {
+        "time": "4:51.80",
+        "seconds": 291.8
+       }
+      },
+      {
+       "cqt": {
+        "time": "4:43.00",
+        "seconds": 283.0
+       },
+       "qt": {
+        "time": "4:37.90",
+        "seconds": 277.9
+       }
+      },
+      {
+       "cqt": {
+        "time": "4:33.20",
+        "seconds": 273.2
+       },
+       "qt": {
+        "time": "4:28.50",
+        "seconds": 268.5
+       }
+      },
+      {
+       "cqt": {
+        "time": "4:26.70",
+        "seconds": 266.7
+       },
+       "qt": {
+        "time": "4:25.10",
+        "seconds": 265.1
+       }
+      },
+      {
+       "cqt": {
+        "time": "4:22.40",
+        "seconds": 262.4
+       },
+       "qt": {
+        "time": "4:19.00",
+        "seconds": 259.0
+       }
+      }
+     ],
+     "female": [
+      {
+       "cqt": {
+        "time": "5:37.20",
+        "seconds": 337.2
+       },
+       "qt": {
+        "time": "5:33.70",
+        "seconds": 333.7
+       }
+      },
+      {
+       "cqt": {
+        "time": "5:19.40",
+        "seconds": 319.4
+       },
+       "qt": {
+        "time": "5:14.50",
+        "seconds": 314.5
+       }
+      },
+      {
+       "cqt": {
+        "time": "5:03.40",
+        "seconds": 303.4
+       },
+       "qt": {
+        "time": "5:00.20",
+        "seconds": 300.2
+       }
+      },
+      {
+       "cqt": {
+        "time": "4:55.80",
+        "seconds": 295.8
+       },
+       "qt": {
+        "time": "4:53.40",
+        "seconds": 293.4
+       }
+      },
+      {
+       "cqt": {
+        "time": "4:50.90",
+        "seconds": 290.9
+       },
+       "qt": {
+        "time": "4:47.80",
+        "seconds": 287.8
+       }
+      },
+      {
+       "cqt": {
+        "time": "4:44.00",
+        "seconds": 284.0
+       },
+       "qt": {
+        "time": "4:38.00",
+        "seconds": 278.0
+       }
+      },
+      {
+       "cqt": {
+        "time": "4:44.00",
+        "seconds": 284.0
+       },
+       "qt": {
+        "time": "4:38.00",
+        "seconds": 278.0
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "800m Freestyle",
+   "distance": 800,
+   "stroke": "Freestyle",
+   "courses": [
+    {
+     "course": "50m",
+     "male": [
+      {
+       "cqt": {
+        "time": "11:45.00",
+        "seconds": 705.0
+       }
+      },
+      {
+       "cqt": {
+        "time": "11:03.80",
+        "seconds": 663.8
+       }
+      },
+      {
+       "cqt": {
+        "time": "10:24.80",
+        "seconds": 624.8
+       }
+      },
+      {
+       "cqt": {
+        "time": "9:47.40",
+        "seconds": 587.4
+       }
+      },
+      {
+       "cqt": {
+        "time": "9:30.70",
+        "seconds": 570.7
+       }
+      },
+      {
+       "cqt": {
+        "time": "9:16.30",
+        "seconds": 556.3
+       }
+      },
+      {
+       "cqt": {
+        "time": "9:10.60",
+        "seconds": 550.6
+       }
+      }
+     ],
+     "female": [
+      {
+       "cqt": {
+        "time": "11:43.30",
+        "seconds": 703.3
+       }
+      },
+      {
+       "cqt": {
+        "time": "10:44.00",
+        "seconds": 644.0
+       }
+      },
+      {
+       "cqt": {
+        "time": "10:28.30",
+        "seconds": 628.3
+       }
+      },
+      {
+       "cqt": {
+        "time": "10:14.50",
+        "seconds": 614.5
+       }
+      },
+      {
+       "cqt": {
+        "time": "10:08.80",
+        "seconds": 608.8
+       }
+      },
+      {
+       "cqt": {
+        "time": "9:39.50",
+        "seconds": 579.5
+       }
+      },
+      {
+       "cqt": {
+        "time": "9:39.50",
+        "seconds": 579.5
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "1500m Freestyle",
+   "distance": 1500,
+   "stroke": "Freestyle",
+   "courses": [
+    {
+     "course": "50m",
+     "male": [
+      {
+       "cqt": {
+        "time": "21:00.00",
+        "seconds": 1260.0
+       }
+      },
+      {
+       "cqt": {
+        "time": "20:00.00",
+        "seconds": 1200.0
+       }
+      },
+      {
+       "cqt": {
+        "time": "19:30.00",
+        "seconds": 1170.0
+       }
+      },
+      {
+       "cqt": {
+        "time": "18:30.00",
+        "seconds": 1110.0
+       }
+      },
+      {
+       "cqt": {
+        "time": "17:50.00",
+        "seconds": 1070.0
+       }
+      },
+      {
+       "cqt": {
+        "time": "17:40.00",
+        "seconds": 1060.0
+       }
+      },
+      {
+       "cqt": {
+        "time": "17:40.00",
+        "seconds": 1060.0
+       }
+      }
+     ],
+     "female": [
+      {
+       "cqt": {
+        "time": "22:00.00",
+        "seconds": 1320.0
+       }
+      },
+      {
+       "cqt": {
+        "time": "21:00.00",
+        "seconds": 1260.0
+       }
+      },
+      {
+       "cqt": {
+        "time": "19:30.00",
+        "seconds": 1170.0
+       }
+      },
+      {
+       "cqt": {
+        "time": "19:10.00",
+        "seconds": 1150.0
+       }
+      },
+      {
+       "cqt": {
+        "time": "18:45.00",
+        "seconds": 1125.0
+       }
+      },
+      {
+       "cqt": {
+        "time": "18:45.00",
+        "seconds": 1125.0
+       }
+      },
+      {
+       "cqt": {
+        "time": "18:45.00",
+        "seconds": 1125.0
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "50m Backstroke",
+   "distance": 50,
+   "stroke": "Backstroke",
+   "courses": [
+    {
+     "course": "25m",
+     "male": [
+      {
+       "cqt": {
+        "time": "38.30",
+        "seconds": 38.3
+       },
+       "qt": {
+        "time": "37.30",
+        "seconds": 37.3
+       }
+      },
+      {
+       "cqt": {
+        "time": "36.60",
+        "seconds": 36.6
+       },
+       "qt": {
+        "time": "36.00",
+        "seconds": 36.0
+       }
+      },
+      {
+       "cqt": {
+        "time": "33.50",
+        "seconds": 33.5
+       },
+       "qt": {
+        "time": "33.20",
+        "seconds": 33.2
+       }
+      },
+      {
+       "cqt": {
+        "time": "31.30",
+        "seconds": 31.3
+       },
+       "qt": {
+        "time": "30.30",
+        "seconds": 30.3
+       }
+      },
+      {
+       "cqt": {
+        "time": "30.40",
+        "seconds": 30.4
+       },
+       "qt": {
+        "time": "29.80",
+        "seconds": 29.8
+       }
+      },
+      {
+       "cqt": {
+        "time": "29.20",
+        "seconds": 29.2
+       },
+       "qt": {
+        "time": "28.80",
+        "seconds": 28.8
+       }
+      },
+      {
+       "cqt": {
+        "time": "29.30",
+        "seconds": 29.3
+       },
+       "qt": {
+        "time": "28.70",
+        "seconds": 28.7
+       }
+      }
+     ],
+     "female": [
+      {
+       "cqt": {
+        "time": "38.00",
+        "seconds": 38.0
+       },
+       "qt": {
+        "time": "37.80",
+        "seconds": 37.8
+       }
+      },
+      {
+       "cqt": {
+        "time": "35.50",
+        "seconds": 35.5
+       },
+       "qt": {
+        "time": "35.00",
+        "seconds": 35.0
+       }
+      },
+      {
+       "cqt": {
+        "time": "34.00",
+        "seconds": 34.0
+       },
+       "qt": {
+        "time": "33.50",
+        "seconds": 33.5
+       }
+      },
+      {
+       "cqt": {
+        "time": "33.00",
+        "seconds": 33.0
+       },
+       "qt": {
+        "time": "32.70",
+        "seconds": 32.7
+       }
+      },
+      {
+       "cqt": {
+        "time": "32.80",
+        "seconds": 32.8
+       },
+       "qt": {
+        "time": "32.30",
+        "seconds": 32.3
+       }
+      },
+      {
+       "cqt": {
+        "time": "32.00",
+        "seconds": 32.0
+       },
+       "qt": {
+        "time": "31.50",
+        "seconds": 31.5
+       }
+      },
+      {
+       "cqt": {
+        "time": "31.70",
+        "seconds": 31.7
+       },
+       "qt": {
+        "time": "31.30",
+        "seconds": 31.3
+       }
+      }
+     ]
+    },
+    {
+     "course": "50m",
+     "male": [
+      {
+       "cqt": {
+        "time": "38.80",
+        "seconds": 38.8
+       },
+       "qt": {
+        "time": "37.80",
+        "seconds": 37.8
+       }
+      },
+      {
+       "cqt": {
+        "time": "37.10",
+        "seconds": 37.1
+       },
+       "qt": {
+        "time": "36.60",
+        "seconds": 36.6
+       }
+      },
+      {
+       "cqt": {
+        "time": "34.10",
+        "seconds": 34.1
+       },
+       "qt": {
+        "time": "33.80",
+        "seconds": 33.8
+       }
+      },
+      {
+       "cqt": {
+        "time": "31.90",
+        "seconds": 31.9
+       },
+       "qt": {
+        "time": "31.00",
+        "seconds": 31.0
+       }
+      },
+      {
+       "cqt": {
+        "time": "31.10",
+        "seconds": 31.1
+       },
+       "qt": {
+        "time": "30.50",
+        "seconds": 30.5
+       }
+      },
+      {
+       "cqt": {
+        "time": "29.90",
+        "seconds": 29.9
+       },
+       "qt": {
+        "time": "29.50",
+        "seconds": 29.5
+       }
+      },
+      {
+       "cqt": {
+        "time": "30.00",
+        "seconds": 30.0
+       },
+       "qt": {
+        "time": "29.40",
+        "seconds": 29.4
+       }
+      }
+     ],
+     "female": [
+      {
+       "cqt": {
+        "time": "38.50",
+        "seconds": 38.5
+       },
+       "qt": {
+        "time": "38.30",
+        "seconds": 38.3
+       }
+      },
+      {
+       "cqt": {
+        "time": "36.10",
+        "seconds": 36.1
+       },
+       "qt": {
+        "time": "35.60",
+        "seconds": 35.6
+       }
+      },
+      {
+       "cqt": {
+        "time": "34.60",
+        "seconds": 34.6
+       },
+       "qt": {
+        "time": "34.10",
+        "seconds": 34.1
+       }
+      },
+      {
+       "cqt": {
+        "time": "33.60",
+        "seconds": 33.6
+       },
+       "qt": {
+        "time": "33.30",
+        "seconds": 33.3
+       }
+      },
+      {
+       "cqt": {
+        "time": "33.40",
+        "seconds": 33.4
+       },
+       "qt": {
+        "time": "32.90",
+        "seconds": 32.9
+       }
+      },
+      {
+       "cqt": {
+        "time": "32.60",
+        "seconds": 32.6
+       },
+       "qt": {
+        "time": "32.10",
+        "seconds": 32.1
+       }
+      },
+      {
+       "cqt": {
+        "time": "32.30",
+        "seconds": 32.3
+       },
+       "qt": {
+        "time": "31.90",
+        "seconds": 31.9
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "100m Backstroke",
+   "distance": 100,
+   "stroke": "Backstroke",
+   "courses": [
+    {
+     "course": "25m",
+     "male": [
+      {
+       "cqt": {
+        "time": "1:23.20",
+        "seconds": 83.2
+       },
+       "qt": {
+        "time": "1:22.20",
+        "seconds": 82.2
+       }
+      },
+      {
+       "cqt": {
+        "time": "1:18.50",
+        "seconds": 78.5
+       },
+       "qt": {
+        "time": "1:17.80",
+        "seconds": 77.8
+       }
+      },
+      {
+       "cqt": {
+        "time": "1:12.20",
+        "seconds": 72.2
+       },
+       "qt": {
+        "time": "1:11.50",
+        "seconds": 71.5
+       }
+      },
+      {
+       "cqt": {
+        "time": "1:07.50",
+        "seconds": 67.5
+       },
+       "qt": {
+        "time": "1:06.60",
+        "seconds": 66.6
+       }
+      },
+      {
+       "cqt": {
+        "time": "1:05.40",
+        "seconds": 65.4
+       },
+       "qt": {
+        "time": "1:04.40",
+        "seconds": 64.4
+       }
+      },
+      {
+       "cqt": {
+        "time": "1:03.00",
+        "seconds": 63.0
+       },
+       "qt": {
+        "time": "1:02.50",
+        "seconds": 62.5
+       }
+      },
+      {
+       "cqt": {
+        "time": "1:02.10",
+        "seconds": 62.1
+       },
+       "qt": {
+        "time": "1:00.60",
+        "seconds": 60.6
+       }
+      }
+     ],
+     "female": [
+      {
+       "cqt": {
+        "time": "1:23.00",
+        "seconds": 83.0
+       },
+       "qt": {
+        "time": "1:22.40",
+        "seconds": 82.4
+       }
+      },
+      {
+       "cqt": {
+        "time": "1:17.30",
+        "seconds": 77.3
+       },
+       "qt": {
+        "time": "1:16.60",
+        "seconds": 76.6
+       }
+      },
+      {
+       "cqt": {
+        "time": "1:13.90",
+        "seconds": 73.9
+       },
+       "qt": {
+        "time": "1:12.70",
+        "seconds": 72.7
+       }
+      },
+      {
+       "cqt": {
+        "time": "1:11.50",
+        "seconds": 71.5
+       },
+       "qt": {
+        "time": "1:10.80",
+        "seconds": 70.8
+       }
+      },
+      {
+       "cqt": {
+        "time": "1:10.00",
+        "seconds": 70.0
+       },
+       "qt": {
+        "time": "1:09.60",
+        "seconds": 69.6
+       }
+      },
+      {
+       "cqt": {
+        "time": "1:09.00",
+        "seconds": 69.0
+       },
+       "qt": {
+        "time": "1:08.10",
+        "seconds": 68.1
+       }
+      },
+      {
+       "cqt": {
+        "time": "1:08.20",
+        "seconds": 68.2
+       },
+       "qt": {
+        "time": "1:07.50",
+        "seconds": 67.5
+       }
+      }
+     ]
+    },
+    {
+     "course": "50m",
+     "male": [
+      {
+       "cqt": {
+        "time": "1:24.20",
+        "seconds": 84.2
+       },
+       "qt": {
+        "time": "1:23.20",
+        "seconds": 83.2
+       }
+      },
+      {
+       "cqt": {
+        "time": "1:19.50",
+        "seconds": 79.5
+       },
+       "qt": {
+        "time": "1:18.80",
+        "seconds": 78.8
+       }
+      },
+      {
+       "cqt": {
+        "time": "1:13.30",
+        "seconds": 73.3
+       },
+       "qt": {
+        "time": "1:12.60",
+        "seconds": 72.6
+       }
+      },
+      {
+       "cqt": {
+        "time": "1:08.70",
+        "seconds": 68.7
+       },
+       "qt": {
+        "time": "1:07.80",
+        "seconds": 67.8
+       }
+      },
+      {
+       "cqt": {
+        "time": "1:06.60",
+        "seconds": 66.6
+       },
+       "qt": {
+        "time": "1:05.60",
+        "seconds": 65.6
+       }
+      },
+      {
+       "cqt": {
+        "time": "1:04.30",
+        "seconds": 64.3
+       },
+       "qt": {
+        "time": "1:03.80",
+        "seconds": 63.8
+       }
+      },
+      {
+       "cqt": {
+        "time": "1:03.40",
+        "seconds": 63.4
+       },
+       "qt": {
+        "time": "1:01.90",
+        "seconds": 61.9
+       }
+      }
+     ],
+     "female": [
+      {
+       "cqt": {
+        "time": "1:24.00",
+        "seconds": 84.0
+       },
+       "qt": {
+        "time": "1:23.40",
+        "seconds": 83.4
+       }
+      },
+      {
+       "cqt": {
+        "time": "1:18.30",
+        "seconds": 78.3
+       },
+       "qt": {
+        "time": "1:17.60",
+        "seconds": 77.6
+       }
+      },
+      {
+       "cqt": {
+        "time": "1:15.00",
+        "seconds": 75.0
+       },
+       "qt": {
+        "time": "1:13.80",
+        "seconds": 73.8
+       }
+      },
+      {
+       "cqt": {
+        "time": "1:12.60",
+        "seconds": 72.6
+       },
+       "qt": {
+        "time": "1:11.90",
+        "seconds": 71.9
+       }
+      },
+      {
+       "cqt": {
+        "time": "1:11.10",
+        "seconds": 71.1
+       },
+       "qt": {
+        "time": "1:10.70",
+        "seconds": 70.7
+       }
+      },
+      {
+       "cqt": {
+        "time": "1:10.20",
+        "seconds": 70.2
+       },
+       "qt": {
+        "time": "1:09.30",
+        "seconds": 69.3
+       }
+      },
+      {
+       "cqt": {
+        "time": "1:09.40",
+        "seconds": 69.4
+       },
+       "qt": {
+        "time": "1:08.70",
+        "seconds": 68.7
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "200m Backstroke",
+   "distance": 200,
+   "stroke": "Backstroke",
+   "courses": [
+    {
+     "course": "25m",
+     "male": [
+      {
+       "cqt": {
+        "time": "2:57.00",
+        "seconds": 177.0
+       },
+       "qt": {
+        "time": "2:53.70",
+        "seconds": 173.7
+       }
+      },
+      {
+       "cqt": {
+        "time": "2:46.00",
+        "seconds": 166.0
+       },
+       "qt": {
+        "time": "2:44.50",
+        "seconds": 164.5
+       }
+      },
+      {
+       "cqt": {
+        "time": "2:33.60",
+        "seconds": 153.6
+       },
+       "qt": {
+        "time": "2:32.60",
+        "seconds": 152.6
+       }
+      },
+      {
+       "cqt": {
+        "time": "2:24.00",
+        "seconds": 144.0
+       },
+       "qt": {
+        "time": "2:21.00",
+        "seconds": 141.0
+       }
+      },
+      {
+       "cqt": {
+        "time": "2:21.40",
+        "seconds": 141.4
+       },
+       "qt": {
+        "time": "2:19.40",
+        "seconds": 139.4
+       }
+      },
+      {
+       "cqt": {
+        "time": "2:18.50",
+        "seconds": 138.5
+       },
+       "qt": {
+        "time": "2:16.50",
+        "seconds": 136.5
+       }
+      },
+      {
+       "cqt": {
+        "time": "2:17.00",
+        "seconds": 137.0
+       },
+       "qt": {
+        "time": "2:14.20",
+        "seconds": 134.2
+       }
+      }
+     ],
+     "female": [
+      {
+       "cqt": {
+        "time": "2:57.80",
+        "seconds": 177.8
+       },
+       "qt": {
+        "time": "2:51.70",
+        "seconds": 171.7
+       }
+      },
+      {
+       "cqt": {
+        "time": "2:47.10",
+        "seconds": 167.1
+       },
+       "qt": {
+        "time": "2:43.00",
+        "seconds": 163.0
+       }
+      },
+      {
+       "cqt": {
+        "time": "2:38.40",
+        "seconds": 158.4
+       },
+       "qt": {
+        "time": "2:35.50",
+        "seconds": 155.5
+       }
+      },
+      {
+       "cqt": {
+        "time": "2:34.70",
+        "seconds": 154.7
+       },
+       "qt": {
+        "time": "2:33.10",
+        "seconds": 153.1
+       }
+      },
+      {
+       "cqt": {
+        "time": "2:30.60",
+        "seconds": 150.6
+       },
+       "qt": {
+        "time": "2:25.90",
+        "seconds": 145.9
+       }
+      },
+      {
+       "cqt": {
+        "time": "2:28.70",
+        "seconds": 148.7
+       },
+       "qt": {
+        "time": "2:22.00",
+        "seconds": 142.0
+       }
+      },
+      {
+       "cqt": {
+        "time": "2:28.70",
+        "seconds": 148.7
+       },
+       "qt": {
+        "time": "2:22.00",
+        "seconds": 142.0
+       }
+      }
+     ]
+    },
+    {
+     "course": "50m",
+     "male": [
+      {
+       "cqt": {
+        "time": "2:58.90",
+        "seconds": 178.9
+       },
+       "qt": {
+        "time": "2:55.60",
+        "seconds": 175.6
+       }
+      },
+      {
+       "cqt": {
+        "time": "2:48.00",
+        "seconds": 168.0
+       },
+       "qt": {
+        "time": "2:46.50",
+        "seconds": 166.5
+       }
+      },
+      {
+       "cqt": {
+        "time": "2:35.80",
+        "seconds": 155.8
+       },
+       "qt": {
+        "time": "2:34.80",
+        "seconds": 154.8
+       }
+      },
+      {
+       "cqt": {
+        "time": "2:26.30",
+        "seconds": 146.3
+       },
+       "qt": {
+        "time": "2:23.30",
+        "seconds": 143.3
+       }
+      },
+      {
+       "cqt": {
+        "time": "2:23.70",
+        "seconds": 143.7
+       },
+       "qt": {
+        "time": "2:21.80",
+        "seconds": 141.8
+       }
+      },
+      {
+       "cqt": {
+        "time": "2:20.90",
+        "seconds": 140.9
+       },
+       "qt": {
+        "time": "2:18.90",
+        "seconds": 138.9
+       }
+      },
+      {
+       "cqt": {
+        "time": "2:19.40",
+        "seconds": 139.4
+       },
+       "qt": {
+        "time": "2:16.70",
+        "seconds": 136.7
+       }
+      }
+     ],
+     "female": [
+      {
+       "cqt": {
+        "time": "2:59.70",
+        "seconds": 179.7
+       },
+       "qt": {
+        "time": "2:53.60",
+        "seconds": 173.6
+       }
+      },
+      {
+       "cqt": {
+        "time": "2:49.10",
+        "seconds": 169.1
+       },
+       "qt": {
+        "time": "2:45.00",
+        "seconds": 165.0
+       }
+      },
+      {
+       "cqt": {
+        "time": "2:40.50",
+        "seconds": 160.5
+       },
+       "qt": {
+        "time": "2:37.60",
+        "seconds": 157.6
+       }
+      },
+      {
+       "cqt": {
+        "time": "2:36.80",
+        "seconds": 156.8
+       },
+       "qt": {
+        "time": "2:35.30",
+        "seconds": 155.3
+       }
+      },
+      {
+       "cqt": {
+        "time": "2:32.80",
+        "seconds": 152.8
+       },
+       "qt": {
+        "time": "2:28.20",
+        "seconds": 148.2
+       }
+      },
+      {
+       "cqt": {
+        "time": "2:30.90",
+        "seconds": 150.9
+       },
+       "qt": {
+        "time": "2:24.30",
+        "seconds": 144.3
+       }
+      },
+      {
+       "cqt": {
+        "time": "2:30.90",
+        "seconds": 150.9
+       },
+       "qt": {
+        "time": "2:24.30",
+        "seconds": 144.3
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "50m Butterfly",
+   "distance": 50,
+   "stroke": "Butterfly",
+   "courses": [
+    {
+     "course": "25m",
+     "male": [
+      {
+       "cqt": {
+        "time": "37.20",
+        "seconds": 37.2
+       },
+       "qt": {
+        "time": "36.50",
+        "seconds": 36.5
+       }
+      },
+      {
+       "cqt": {
+        "time": "35.00",
+        "seconds": 35.0
+       },
+       "qt": {
+        "time": "34.50",
+        "seconds": 34.5
+       }
+      },
+      {
+       "cqt": {
+        "time": "31.70",
+        "seconds": 31.7
+       },
+       "qt": {
+        "time": "31.40",
+        "seconds": 31.4
+       }
+      },
+      {
+       "cqt": {
+        "time": "29.60",
+        "seconds": 29.6
+       },
+       "qt": {
+        "time": "29.20",
+        "seconds": 29.2
+       }
+      },
+      {
+       "cqt": {
+        "time": "28.60",
+        "seconds": 28.6
+       },
+       "qt": {
+        "time": "28.20",
+        "seconds": 28.2
+       }
+      },
+      {
+       "cqt": {
+        "time": "27.20",
+        "seconds": 27.2
+       },
+       "qt": {
+        "time": "26.80",
+        "seconds": 26.8
+       }
+      },
+      {
+       "cqt": {
+        "time": "27.00",
+        "seconds": 27.0
+       },
+       "qt": {
+        "time": "26.60",
+        "seconds": 26.6
+       }
+      }
+     ],
+     "female": [
+      {
+       "cqt": {
+        "time": "36.50",
+        "seconds": 36.5
+       },
+       "qt": {
+        "time": "36.20",
+        "seconds": 36.2
+       }
+      },
+      {
+       "cqt": {
+        "time": "34.40",
+        "seconds": 34.4
+       },
+       "qt": {
+        "time": "34.20",
+        "seconds": 34.2
+       }
+      },
+      {
+       "cqt": {
+        "time": "32.35",
+        "seconds": 32.35
+       },
+       "qt": {
+        "time": "32.00",
+        "seconds": 32.0
+       }
+      },
+      {
+       "cqt": {
+        "time": "31.50",
+        "seconds": 31.5
+       },
+       "qt": {
+        "time": "31.25",
+        "seconds": 31.25
+       }
+      },
+      {
+       "cqt": {
+        "time": "31.00",
+        "seconds": 31.0
+       },
+       "qt": {
+        "time": "30.40",
+        "seconds": 30.4
+       }
+      },
+      {
+       "cqt": {
+        "time": "30.50",
+        "seconds": 30.5
+       },
+       "qt": {
+        "time": "29.70",
+        "seconds": 29.7
+       }
+      },
+      {
+       "cqt": {
+        "time": "30.10",
+        "seconds": 30.1
+       },
+       "qt": {
+        "time": "29.70",
+        "seconds": 29.7
+       }
+      }
+     ]
+    },
+    {
+     "course": "50m",
+     "male": [
+      {
+       "cqt": {
+        "time": "37.70",
+        "seconds": 37.7
+       },
+       "qt": {
+        "time": "37.00",
+        "seconds": 37.0
+       }
+      },
+      {
+       "cqt": {
+        "time": "35.50",
+        "seconds": 35.5
+       },
+       "qt": {
+        "time": "35.00",
+        "seconds": 35.0
+       }
+      },
+      {
+       "cqt": {
+        "time": "32.30",
+        "seconds": 32.3
+       },
+       "qt": {
+        "time": "32.00",
+        "seconds": 32.0
+       }
+      },
+      {
+       "cqt": {
+        "time": "30.20",
+        "seconds": 30.2
+       },
+       "qt": {
+        "time": "29.80",
+        "seconds": 29.8
+       }
+      },
+      {
+       "cqt": {
+        "time": "29.30",
+        "seconds": 29.3
+       },
+       "qt": {
+        "time": "28.90",
+        "seconds": 28.9
+       }
+      },
+      {
+       "cqt": {
+        "time": "27.90",
+        "seconds": 27.9
+       },
+       "qt": {
+        "time": "27.50",
+        "seconds": 27.5
+       }
+      },
+      {
+       "cqt": {
+        "time": "27.70",
+        "seconds": 27.7
+       },
+       "qt": {
+        "time": "27.30",
+        "seconds": 27.3
+       }
+      }
+     ],
+     "female": [
+      {
+       "cqt": {
+        "time": "37.00",
+        "seconds": 37.0
+       },
+       "qt": {
+        "time": "36.70",
+        "seconds": 36.7
+       }
+      },
+      {
+       "cqt": {
+        "time": "34.90",
+        "seconds": 34.9
+       },
+       "qt": {
+        "time": "34.80",
+        "seconds": 34.8
+       }
+      },
+      {
+       "cqt": {
+        "time": "32.90",
+        "seconds": 32.9
+       },
+       "qt": {
+        "time": "32.60",
+        "seconds": 32.6
+       }
+      },
+      {
+       "cqt": {
+        "time": "32.10",
+        "seconds": 32.1
+       },
+       "qt": {
+        "time": "31.90",
+        "seconds": 31.9
+       }
+      },
+      {
+       "cqt": {
+        "time": "31.60",
+        "seconds": 31.6
+       },
+       "qt": {
+        "time": "31.00",
+        "seconds": 31.0
+       }
+      },
+      {
+       "cqt": {
+        "time": "31.10",
+        "seconds": 31.1
+       },
+       "qt": {
+        "time": "30.30",
+        "seconds": 30.3
+       }
+      },
+      {
+       "cqt": {
+        "time": "30.70",
+        "seconds": 30.7
+       },
+       "qt": {
+        "time": "30.30",
+        "seconds": 30.3
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "100m Butterfly",
+   "distance": 100,
+   "stroke": "Butterfly",
+   "courses": [
+    {
+     "course": "25m",
+     "male": [
+      {
+       "cqt": {
+        "time": "1:28.60",
+        "seconds": 88.6
+       },
+       "qt": {
+        "time": "1:25.90",
+        "seconds": 85.9
+       }
+      },
+      {
+       "cqt": {
+        "time": "1:22.00",
+        "seconds": 82.0
+       },
+       "qt": {
+        "time": "1:20.00",
+        "seconds": 80.0
+       }
+      },
+      {
+       "cqt": {
+        "time": "1:13.80",
+        "seconds": 73.8
+       },
+       "qt": {
+        "time": "1:12.90",
+        "seconds": 72.9
+       }
+      },
+      {
+       "cqt": {
+        "time": "1:08.00",
+        "seconds": 68.0
+       },
+       "qt": {
+        "time": "1:05.90",
+        "seconds": 65.9
+       }
+      },
+      {
+       "cqt": {
+        "time": "1:05.10",
+        "seconds": 65.1
+       },
+       "qt": {
+        "time": "1:03.60",
+        "seconds": 63.6
+       }
+      },
+      {
+       "cqt": {
+        "time": "1:01.50",
+        "seconds": 61.5
+       },
+       "qt": {
+        "time": "1:00.50",
+        "seconds": 60.5
+       }
+      },
+      {
+       "cqt": {
+        "time": "1:00.60",
+        "seconds": 60.6
+       },
+       "qt": {
+        "time": "59.70",
+        "seconds": 59.7
+       }
+      }
+     ],
+     "female": [
+      {
+       "cqt": {
+        "time": "1:29.10",
+        "seconds": 89.1
+       },
+       "qt": {
+        "time": "1:27.20",
+        "seconds": 87.2
+       }
+      },
+      {
+       "cqt": {
+        "time": "1:21.50",
+        "seconds": 81.5
+       },
+       "qt": {
+        "time": "1:20.00",
+        "seconds": 80.0
+       }
+      },
+      {
+       "cqt": {
+        "time": "1:15.50",
+        "seconds": 75.5
+       },
+       "qt": {
+        "time": "1:13.40",
+        "seconds": 73.4
+       }
+      },
+      {
+       "cqt": {
+        "time": "1:12.60",
+        "seconds": 72.6
+       },
+       "qt": {
+        "time": "1:10.80",
+        "seconds": 70.8
+       }
+      },
+      {
+       "cqt": {
+        "time": "1:10.40",
+        "seconds": 70.4
+       },
+       "qt": {
+        "time": "1:08.60",
+        "seconds": 68.6
+       }
+      },
+      {
+       "cqt": {
+        "time": "1:08.50",
+        "seconds": 68.5
+       },
+       "qt": {
+        "time": "1:07.00",
+        "seconds": 67.0
+       }
+      },
+      {
+       "cqt": {
+        "time": "1:08.40",
+        "seconds": 68.4
+       },
+       "qt": {
+        "time": "1:07.00",
+        "seconds": 67.0
+       }
+      }
+     ]
+    },
+    {
+     "course": "50m",
+     "male": [
+      {
+       "cqt": {
+        "time": "1:29.50",
+        "seconds": 89.5
+       },
+       "qt": {
+        "time": "1:26.80",
+        "seconds": 86.8
+       }
+      },
+      {
+       "cqt": {
+        "time": "1:22.90",
+        "seconds": 82.9
+       },
+       "qt": {
+        "time": "1:20.90",
+        "seconds": 80.9
+       }
+      },
+      {
+       "cqt": {
+        "time": "1:14.80",
+        "seconds": 74.8
+       },
+       "qt": {
+        "time": "1:13.90",
+        "seconds": 73.9
+       }
+      },
+      {
+       "cqt": {
+        "time": "1:09.10",
+        "seconds": 69.1
+       },
+       "qt": {
+        "time": "1:07.00",
+        "seconds": 67.0
+       }
+      },
+      {
+       "cqt": {
+        "time": "1:06.30",
+        "seconds": 66.3
+       },
+       "qt": {
+        "time": "1:04.80",
+        "seconds": 64.8
+       }
+      },
+      {
+       "cqt": {
+        "time": "1:02.70",
+        "seconds": 62.7
+       },
+       "qt": {
+        "time": "1:01.70",
+        "seconds": 61.7
+       }
+      },
+      {
+       "cqt": {
+        "time": "1:01.80",
+        "seconds": 61.8
+       },
+       "qt": {
+        "time": "1:01.00",
+        "seconds": 61.0
+       }
+      }
+     ],
+     "female": [
+      {
+       "cqt": {
+        "time": "1:30.00",
+        "seconds": 90.0
+       },
+       "qt": {
+        "time": "1:28.10",
+        "seconds": 88.1
+       }
+      },
+      {
+       "cqt": {
+        "time": "1:22.40",
+        "seconds": 82.4
+       },
+       "qt": {
+        "time": "1:20.90",
+        "seconds": 80.9
+       }
+      },
+      {
+       "cqt": {
+        "time": "1:16.50",
+        "seconds": 76.5
+       },
+       "qt": {
+        "time": "1:14.40",
+        "seconds": 74.4
+       }
+      },
+      {
+       "cqt": {
+        "time": "1:13.60",
+        "seconds": 73.6
+       },
+       "qt": {
+        "time": "1:11.90",
+        "seconds": 71.9
+       }
+      },
+      {
+       "cqt": {
+        "time": "1:11.50",
+        "seconds": 71.5
+       },
+       "qt": {
+        "time": "1:09.70",
+        "seconds": 69.7
+       }
+      },
+      {
+       "cqt": {
+        "time": "1:09.60",
+        "seconds": 69.6
+       },
+       "qt": {
+        "time": "1:08.10",
+        "seconds": 68.1
+       }
+      },
+      {
+       "cqt": {
+        "time": "1:09.50",
+        "seconds": 69.5
+       },
+       "qt": {
+        "time": "1:08.10",
+        "seconds": 68.1
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "200m Butterfly",
+   "distance": 200,
+   "stroke": "Butterfly",
+   "courses": [
+    {
+     "course": "25m",
+     "male": [
+      {
+       "cqt": {
+        "time": "3:20.40",
+        "seconds": 200.4
+       },
+       "qt": {
+        "time": "3:15.70",
+        "seconds": 195.7
+       }
+      },
+      {
+       "cqt": {
+        "time": "3:13.00",
+        "seconds": 193.0
+       },
+       "qt": {
+        "time": "3:07.50",
+        "seconds": 187.5
+       }
+      },
+      {
+       "cqt": {
+        "time": "2:50.10",
+        "seconds": 170.1
+       },
+       "qt": {
+        "time": "2:42.70",
+        "seconds": 162.7
+       }
+      },
+      {
+       "cqt": {
+        "time": "2:38.00",
+        "seconds": 158.0
+       },
+       "qt": {
+        "time": "2:30.30",
+        "seconds": 150.3
+       }
+      },
+      {
+       "cqt": {
+        "time": "2:27.00",
+        "seconds": 147.0
+       },
+       "qt": {
+        "time": "2:23.00",
+        "seconds": 143.0
+       }
+      },
+      {
+       "cqt": {
+        "time": "2:23.00",
+        "seconds": 143.0
+       },
+       "qt": {
+        "time": "2:20.00",
+        "seconds": 140.0
+       }
+      },
+      {
+       "cqt": {
+        "time": "2:26.00",
+        "seconds": 146.0
+       },
+       "qt": {
+        "time": "2:13.00",
+        "seconds": 133.0
+       }
+      }
+     ],
+     "female": [
+      {
+       "cqt": {
+        "time": "3:36.50",
+        "seconds": 216.5
+       },
+       "qt": {
+        "time": "3:26.00",
+        "seconds": 206.0
+       }
+      },
+      {
+       "cqt": {
+        "time": "3:10.50",
+        "seconds": 190.5
+       },
+       "qt": {
+        "time": "3:01.80",
+        "seconds": 181.8
+       }
+      },
+      {
+       "cqt": {
+        "time": "2:55.00",
+        "seconds": 175.0
+       },
+       "qt": {
+        "time": "2:52.60",
+        "seconds": 172.6
+       }
+      },
+      {
+       "cqt": {
+        "time": "2:46.00",
+        "seconds": 166.0
+       },
+       "qt": {
+        "time": "2:41.60",
+        "seconds": 161.6
+       }
+      },
+      {
+       "cqt": {
+        "time": "2:42.30",
+        "seconds": 162.3
+       },
+       "qt": {
+        "time": "2:36.70",
+        "seconds": 156.7
+       }
+      },
+      {
+       "cqt": {
+        "time": "2:35.00",
+        "seconds": 155.0
+       },
+       "qt": {
+        "time": "2:32.00",
+        "seconds": 152.0
+       }
+      },
+      {
+       "cqt": {
+        "time": "2:35.00",
+        "seconds": 155.0
+       },
+       "qt": {
+        "time": "2:32.00",
+        "seconds": 152.0
+       }
+      }
+     ]
+    },
+    {
+     "course": "50m",
+     "male": [
+      {
+       "cqt": {
+        "time": "3:22.00",
+        "seconds": 202.0
+       },
+       "qt": {
+        "time": "3:17.30",
+        "seconds": 197.3
+       }
+      },
+      {
+       "cqt": {
+        "time": "3:14.60",
+        "seconds": 194.6
+       },
+       "qt": {
+        "time": "3:09.20",
+        "seconds": 189.2
+       }
+      },
+      {
+       "cqt": {
+        "time": "2:51.90",
+        "seconds": 171.9
+       },
+       "qt": {
+        "time": "2:44.60",
+        "seconds": 164.6
+       }
+      },
+      {
+       "cqt": {
+        "time": "2:40.00",
+        "seconds": 160.0
+       },
+       "qt": {
+        "time": "2:32.40",
+        "seconds": 152.4
+       }
+      },
+      {
+       "cqt": {
+        "time": "2:29.10",
+        "seconds": 149.1
+       },
+       "qt": {
+        "time": "2:25.20",
+        "seconds": 145.2
+       }
+      },
+      {
+       "cqt": {
+        "time": "2:25.20",
+        "seconds": 145.2
+       },
+       "qt": {
+        "time": "2:22.20",
+        "seconds": 142.2
+       }
+      },
+      {
+       "cqt": {
+        "time": "2:28.10",
+        "seconds": 148.1
+       },
+       "qt": {
+        "time": "2:15.40",
+        "seconds": 135.4
+       }
+      }
+     ],
+     "female": [
+      {
+       "cqt": {
+        "time": "3:38.00",
+        "seconds": 218.0
+       },
+       "qt": {
+        "time": "3:27.50",
+        "seconds": 207.5
+       }
+      },
+      {
+       "cqt": {
+        "time": "3:12.20",
+        "seconds": 192.2
+       },
+       "qt": {
+        "time": "3:03.50",
+        "seconds": 183.5
+       }
+      },
+      {
+       "cqt": {
+        "time": "2:56.80",
+        "seconds": 176.8
+       },
+       "qt": {
+        "time": "2:54.40",
+        "seconds": 174.4
+       }
+      },
+      {
+       "cqt": {
+        "time": "2:47.90",
+        "seconds": 167.9
+       },
+       "qt": {
+        "time": "2:43.50",
+        "seconds": 163.5
+       }
+      },
+      {
+       "cqt": {
+        "time": "2:44.20",
+        "seconds": 164.2
+       },
+       "qt": {
+        "time": "2:38.70",
+        "seconds": 158.7
+       }
+      },
+      {
+       "cqt": {
+        "time": "2:37.00",
+        "seconds": 157.0
+       },
+       "qt": {
+        "time": "2:34.10",
+        "seconds": 154.1
+       }
+      },
+      {
+       "cqt": {
+        "time": "2:37.00",
+        "seconds": 157.0
+       },
+       "qt": {
+        "time": "2:34.10",
+        "seconds": 154.1
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "50m Breaststroke",
+   "distance": 50,
+   "stroke": "Breaststroke",
+   "courses": [
+    {
+     "course": "25m",
+     "male": [
+      {
+       "cqt": {
+        "time": "43.50",
+        "seconds": 43.5
+       },
+       "qt": {
+        "time": "43.00",
+        "seconds": 43.0
+       }
+      },
+      {
+       "cqt": {
+        "time": "41.50",
+        "seconds": 41.5
+       },
+       "qt": {
+        "time": "40.60",
+        "seconds": 40.6
+       }
+      },
+      {
+       "cqt": {
+        "time": "37.40",
+        "seconds": 37.4
+       },
+       "qt": {
+        "time": "37.20",
+        "seconds": 37.2
+       }
+      },
+      {
+       "cqt": {
+        "time": "35.00",
+        "seconds": 35.0
+       },
+       "qt": {
+        "time": "34.20",
+        "seconds": 34.2
+       }
+      },
+      {
+       "cqt": {
+        "time": "33.80",
+        "seconds": 33.8
+       },
+       "qt": {
+        "time": "32.70",
+        "seconds": 32.7
+       }
+      },
+      {
+       "cqt": {
+        "time": "32.10",
+        "seconds": 32.1
+       },
+       "qt": {
+        "time": "31.70",
+        "seconds": 31.7
+       }
+      },
+      {
+       "cqt": {
+        "time": "32.10",
+        "seconds": 32.1
+       },
+       "qt": {
+        "time": "31.90",
+        "seconds": 31.9
+       }
+      }
+     ],
+     "female": [
+      {
+       "cqt": {
+        "time": "43.60",
+        "seconds": 43.6
+       },
+       "qt": {
+        "time": "43.10",
+        "seconds": 43.1
+       }
+      },
+      {
+       "cqt": {
+        "time": "40.90",
+        "seconds": 40.9
+       },
+       "qt": {
+        "time": "40.30",
+        "seconds": 40.3
+       }
+      },
+      {
+       "cqt": {
+        "time": "38.30",
+        "seconds": 38.3
+       },
+       "qt": {
+        "time": "37.50",
+        "seconds": 37.5
+       }
+      },
+      {
+       "cqt": {
+        "time": "37.00",
+        "seconds": 37.0
+       },
+       "qt": {
+        "time": "36.20",
+        "seconds": 36.2
+       }
+      },
+      {
+       "cqt": {
+        "time": "36.70",
+        "seconds": 36.7
+       },
+       "qt": {
+        "time": "36.10",
+        "seconds": 36.1
+       }
+      },
+      {
+       "cqt": {
+        "time": "36.70",
+        "seconds": 36.7
+       },
+       "qt": {
+        "time": "35.70",
+        "seconds": 35.7
+       }
+      },
+      {
+       "cqt": {
+        "time": "36.60",
+        "seconds": 36.6
+       },
+       "qt": {
+        "time": "35.60",
+        "seconds": 35.6
+       }
+      }
+     ]
+    },
+    {
+     "course": "50m",
+     "male": [
+      {
+       "cqt": {
+        "time": "44.20",
+        "seconds": 44.2
+       },
+       "qt": {
+        "time": "43.70",
+        "seconds": 43.7
+       }
+      },
+      {
+       "cqt": {
+        "time": "42.30",
+        "seconds": 42.3
+       },
+       "qt": {
+        "time": "41.40",
+        "seconds": 41.4
+       }
+      },
+      {
+       "cqt": {
+        "time": "38.20",
+        "seconds": 38.2
+       },
+       "qt": {
+        "time": "38.00",
+        "seconds": 38.0
+       }
+      },
+      {
+       "cqt": {
+        "time": "35.90",
+        "seconds": 35.9
+       },
+       "qt": {
+        "time": "35.10",
+        "seconds": 35.1
+       }
+      },
+      {
+       "cqt": {
+        "time": "34.70",
+        "seconds": 34.7
+       },
+       "qt": {
+        "time": "33.60",
+        "seconds": 33.6
+       }
+      },
+      {
+       "cqt": {
+        "time": "33.10",
+        "seconds": 33.1
+       },
+       "qt": {
+        "time": "32.70",
+        "seconds": 32.7
+       }
+      },
+      {
+       "cqt": {
+        "time": "33.10",
+        "seconds": 33.1
+       },
+       "qt": {
+        "time": "32.90",
+        "seconds": 32.9
+       }
+      }
+     ],
+     "female": [
+      {
+       "cqt": {
+        "time": "44.30",
+        "seconds": 44.3
+       },
+       "qt": {
+        "time": "43.80",
+        "seconds": 43.8
+       }
+      },
+      {
+       "cqt": {
+        "time": "41.70",
+        "seconds": 41.7
+       },
+       "qt": {
+        "time": "41.10",
+        "seconds": 41.1
+       }
+      },
+      {
+       "cqt": {
+        "time": "39.10",
+        "seconds": 39.1
+       },
+       "qt": {
+        "time": "38.30",
+        "seconds": 38.3
+       }
+      },
+      {
+       "cqt": {
+        "time": "37.80",
+        "seconds": 37.8
+       },
+       "qt": {
+        "time": "37.10",
+        "seconds": 37.1
+       }
+      },
+      {
+       "cqt": {
+        "time": "37.50",
+        "seconds": 37.5
+       },
+       "qt": {
+        "time": "37.00",
+        "seconds": 37.0
+       }
+      },
+      {
+       "cqt": {
+        "time": "37.50",
+        "seconds": 37.5
+       },
+       "qt": {
+        "time": "36.60",
+        "seconds": 36.6
+       }
+      },
+      {
+       "cqt": {
+        "time": "37.40",
+        "seconds": 37.4
+       },
+       "qt": {
+        "time": "36.50",
+        "seconds": 36.5
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "100m Breaststroke",
+   "distance": 100,
+   "stroke": "Breaststroke",
+   "courses": [
+    {
+     "course": "25m",
+     "male": [
+      {
+       "cqt": {
+        "time": "1:38.00",
+        "seconds": 98.0
+       },
+       "qt": {
+        "time": "1:36.80",
+        "seconds": 96.8
+       }
+      },
+      {
+       "cqt": {
+        "time": "1:30.60",
+        "seconds": 90.6
+       },
+       "qt": {
+        "time": "1:29.00",
+        "seconds": 89.0
+       }
+      },
+      {
+       "cqt": {
+        "time": "1:22.80",
+        "seconds": 82.8
+       },
+       "qt": {
+        "time": "1:21.00",
+        "seconds": 81.0
+       }
+      },
+      {
+       "cqt": {
+        "time": "1:18.20",
+        "seconds": 78.2
+       },
+       "qt": {
+        "time": "1:16.60",
+        "seconds": 76.6
+       }
+      },
+      {
+       "cqt": {
+        "time": "1:14.10",
+        "seconds": 74.1
+       },
+       "qt": {
+        "time": "1:12.10",
+        "seconds": 72.1
+       }
+      },
+      {
+       "cqt": {
+        "time": "1:11.50",
+        "seconds": 71.5
+       },
+       "qt": {
+        "time": "1:10.40",
+        "seconds": 70.4
+       }
+      },
+      {
+       "cqt": {
+        "time": "1:11.70",
+        "seconds": 71.7
+       },
+       "qt": {
+        "time": "1:10.00",
+        "seconds": 70.0
+       }
+      }
+     ],
+     "female": [
+      {
+       "cqt": {
+        "time": "1:35.90",
+        "seconds": 95.9
+       },
+       "qt": {
+        "time": "1:34.50",
+        "seconds": 94.5
+       }
+      },
+      {
+       "cqt": {
+        "time": "1:29.50",
+        "seconds": 89.5
+       },
+       "qt": {
+        "time": "1:27.00",
+        "seconds": 87.0
+       }
+      },
+      {
+       "cqt": {
+        "time": "1:23.30",
+        "seconds": 83.3
+       },
+       "qt": {
+        "time": "1:21.90",
+        "seconds": 81.9
+       }
+      },
+      {
+       "cqt": {
+        "time": "1:20.00",
+        "seconds": 80.0
+       },
+       "qt": {
+        "time": "1:18.50",
+        "seconds": 78.5
+       }
+      },
+      {
+       "cqt": {
+        "time": "1:20.80",
+        "seconds": 80.8
+       },
+       "qt": {
+        "time": "1:19.50",
+        "seconds": 79.5
+       }
+      },
+      {
+       "cqt": {
+        "time": "1:20.00",
+        "seconds": 80.0
+       },
+       "qt": {
+        "time": "1:18.30",
+        "seconds": 78.3
+       }
+      },
+      {
+       "cqt": {
+        "time": "1:20.00",
+        "seconds": 80.0
+       },
+       "qt": {
+        "time": "1:18.00",
+        "seconds": 78.0
+       }
+      }
+     ]
+    },
+    {
+     "course": "50m",
+     "male": [
+      {
+       "cqt": {
+        "time": "1:39.30",
+        "seconds": 99.3
+       },
+       "qt": {
+        "time": "1:38.10",
+        "seconds": 98.1
+       }
+      },
+      {
+       "cqt": {
+        "time": "1:32.00",
+        "seconds": 92.0
+       },
+       "qt": {
+        "time": "1:30.40",
+        "seconds": 90.4
+       }
+      },
+      {
+       "cqt": {
+        "time": "1:24.30",
+        "seconds": 84.3
+       },
+       "qt": {
+        "time": "1:22.50",
+        "seconds": 82.5
+       }
+      },
+      {
+       "cqt": {
+        "time": "1:19.80",
+        "seconds": 79.8
+       },
+       "qt": {
+        "time": "1:18.20",
+        "seconds": 78.2
+       }
+      },
+      {
+       "cqt": {
+        "time": "1:15.80",
+        "seconds": 75.8
+       },
+       "qt": {
+        "time": "1:13.80",
+        "seconds": 73.8
+       }
+      },
+      {
+       "cqt": {
+        "time": "1:13.20",
+        "seconds": 73.2
+       },
+       "qt": {
+        "time": "1:12.20",
+        "seconds": 72.2
+       }
+      },
+      {
+       "cqt": {
+        "time": "1:13.40",
+        "seconds": 73.4
+       },
+       "qt": {
+        "time": "1:11.80",
+        "seconds": 71.8
+       }
+      }
+     ],
+     "female": [
+      {
+       "cqt": {
+        "time": "1:37.20",
+        "seconds": 97.2
+       },
+       "qt": {
+        "time": "1:35.80",
+        "seconds": 95.8
+       }
+      },
+      {
+       "cqt": {
+        "time": "1:30.90",
+        "seconds": 90.9
+       },
+       "qt": {
+        "time": "1:28.40",
+        "seconds": 88.4
+       }
+      },
+      {
+       "cqt": {
+        "time": "1:24.80",
+        "seconds": 84.8
+       },
+       "qt": {
+        "time": "1:23.40",
+        "seconds": 83.4
+       }
+      },
+      {
+       "cqt": {
+        "time": "1:21.60",
+        "seconds": 81.6
+       },
+       "qt": {
+        "time": "1:20.10",
+        "seconds": 80.1
+       }
+      },
+      {
+       "cqt": {
+        "time": "1:22.30",
+        "seconds": 82.3
+       },
+       "qt": {
+        "time": "1:21.10",
+        "seconds": 81.1
+       }
+      },
+      {
+       "cqt": {
+        "time": "1:21.60",
+        "seconds": 81.6
+       },
+       "qt": {
+        "time": "1:19.90",
+        "seconds": 79.9
+       }
+      },
+      {
+       "cqt": {
+        "time": "1:21.60",
+        "seconds": 81.6
+       },
+       "qt": {
+        "time": "1:19.60",
+        "seconds": 79.6
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "200m Breaststroke",
+   "distance": 200,
+   "stroke": "Breaststroke",
+   "courses": [
+    {
+     "course": "25m",
+     "male": [
+      {
+       "cqt": {
+        "time": "3:25.90",
+        "seconds": 205.9
+       },
+       "qt": {
+        "time": "3:20.80",
+        "seconds": 200.8
+       }
+      },
+      {
+       "cqt": {
+        "time": "3:14.90",
+        "seconds": 194.9
+       },
+       "qt": {
+        "time": "3:12.00",
+        "seconds": 192.0
+       }
+      },
+      {
+       "cqt": {
+        "time": "3:00.20",
+        "seconds": 180.2
+       },
+       "qt": {
+        "time": "2:56.80",
+        "seconds": 176.8
+       }
+      },
+      {
+       "cqt": {
+        "time": "2:49.30",
+        "seconds": 169.3
+       },
+       "qt": {
+        "time": "2:42.10",
+        "seconds": 162.1
+       }
+      },
+      {
+       "cqt": {
+        "time": "2:41.00",
+        "seconds": 161.0
+       },
+       "qt": {
+        "time": "2:38.00",
+        "seconds": 158.0
+       }
+      },
+      {
+       "cqt": {
+        "time": "2:42.10",
+        "seconds": 162.1
+       },
+       "qt": {
+        "time": "2:35.40",
+        "seconds": 155.4
+       }
+      },
+      {
+       "cqt": {
+        "time": "2:38.40",
+        "seconds": 158.4
+       },
+       "qt": {
+        "time": "2:32.60",
+        "seconds": 152.6
+       }
+      }
+     ],
+     "female": [
+      {
+       "cqt": {
+        "time": "3:22.70",
+        "seconds": 202.7
+       },
+       "qt": {
+        "time": "3:20.10",
+        "seconds": 200.1
+       }
+      },
+      {
+       "cqt": {
+        "time": "3:09.00",
+        "seconds": 189.0
+       },
+       "qt": {
+        "time": "3:08.00",
+        "seconds": 188.0
+       }
+      },
+      {
+       "cqt": {
+        "time": "2:58.80",
+        "seconds": 178.8
+       },
+       "qt": {
+        "time": "2:54.20",
+        "seconds": 174.2
+       }
+      },
+      {
+       "cqt": {
+        "time": "2:55.00",
+        "seconds": 175.0
+       },
+       "qt": {
+        "time": "2:51.00",
+        "seconds": 171.0
+       }
+      },
+      {
+       "cqt": {
+        "time": "2:54.00",
+        "seconds": 174.0
+       },
+       "qt": {
+        "time": "2:47.50",
+        "seconds": 167.5
+       }
+      },
+      {
+       "cqt": {
+        "time": "2:50.90",
+        "seconds": 170.9
+       },
+       "qt": {
+        "time": "2:45.00",
+        "seconds": 165.0
+       }
+      },
+      {
+       "cqt": {
+        "time": "2:50.90",
+        "seconds": 170.9
+       },
+       "qt": {
+        "time": "2:45.00",
+        "seconds": 165.0
+       }
+      }
+     ]
+    },
+    {
+     "course": "50m",
+     "male": [
+      {
+       "cqt": {
+        "time": "3:28.50",
+        "seconds": 208.5
+       },
+       "qt": {
+        "time": "3:23.40",
+        "seconds": 203.4
+       }
+      },
+      {
+       "cqt": {
+        "time": "3:17.60",
+        "seconds": 197.6
+       },
+       "qt": {
+        "time": "3:14.70",
+        "seconds": 194.7
+       }
+      },
+      {
+       "cqt": {
+        "time": "3:03.10",
+        "seconds": 183.1
+       },
+       "qt": {
+        "time": "2:59.80",
+        "seconds": 179.8
+       }
+      },
+      {
+       "cqt": {
+        "time": "2:52.40",
+        "seconds": 172.4
+       },
+       "qt": {
+        "time": "2:45.30",
+        "seconds": 165.3
+       }
+      },
+      {
+       "cqt": {
+        "time": "2:44.20",
+        "seconds": 164.2
+       },
+       "qt": {
+        "time": "2:41.30",
+        "seconds": 161.3
+       }
+      },
+      {
+       "cqt": {
+        "time": "2:45.30",
+        "seconds": 165.3
+       },
+       "qt": {
+        "time": "2:38.80",
+        "seconds": 158.8
+       }
+      },
+      {
+       "cqt": {
+        "time": "2:41.70",
+        "seconds": 161.7
+       },
+       "qt": {
+        "time": "2:36.00",
+        "seconds": 156.0
+       }
+      }
+     ],
+     "female": [
+      {
+       "cqt": {
+        "time": "3:25.30",
+        "seconds": 205.3
+       },
+       "qt": {
+        "time": "3:22.70",
+        "seconds": 202.7
+       }
+      },
+      {
+       "cqt": {
+        "time": "3:11.80",
+        "seconds": 191.8
+       },
+       "qt": {
+        "time": "3:10.80",
+        "seconds": 190.8
+       }
+      },
+      {
+       "cqt": {
+        "time": "3:01.70",
+        "seconds": 181.7
+       },
+       "qt": {
+        "time": "2:57.20",
+        "seconds": 177.2
+       }
+      },
+      {
+       "cqt": {
+        "time": "2:58.00",
+        "seconds": 178.0
+       },
+       "qt": {
+        "time": "2:54.10",
+        "seconds": 174.1
+       }
+      },
+      {
+       "cqt": {
+        "time": "2:57.00",
+        "seconds": 177.0
+       },
+       "qt": {
+        "time": "2:50.60",
+        "seconds": 170.6
+       }
+      },
+      {
+       "cqt": {
+        "time": "2:54.00",
+        "seconds": 174.0
+       },
+       "qt": {
+        "time": "2:48.20",
+        "seconds": 168.2
+       }
+      },
+      {
+       "cqt": {
+        "time": "2:54.00",
+        "seconds": 174.0
+       },
+       "qt": {
+        "time": "2:48.20",
+        "seconds": 168.2
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "200m Individual Medley",
+   "distance": 200,
+   "stroke": "Ind Medley",
+   "courses": [
+    {
+     "course": "25m",
+     "male": [
+      {
+       "cqt": {
+        "time": "2:58.90",
+        "seconds": 178.9
+       },
+       "qt": {
+        "time": "2:57.30",
+        "seconds": 177.3
+       }
+      },
+      {
+       "cqt": {
+        "time": "2:51.60",
+        "seconds": 171.6
+       },
+       "qt": {
+        "time": "2:49.60",
+        "seconds": 169.6
+       }
+      },
+      {
+       "cqt": {
+        "time": "2:36.30",
+        "seconds": 156.3
+       },
+       "qt": {
+        "time": "2:33.90",
+        "seconds": 153.9
+       }
+      },
+      {
+       "cqt": {
+        "time": "2:25.70",
+        "seconds": 145.7
+       },
+       "qt": {
+        "time": "2:24.40",
+        "seconds": 144.4
+       }
+      },
+      {
+       "cqt": {
+        "time": "2:20.60",
+        "seconds": 140.6
+       },
+       "qt": {
+        "time": "2:17.90",
+        "seconds": 137.9
+       }
+      },
+      {
+       "cqt": {
+        "time": "2:16.50",
+        "seconds": 136.5
+       },
+       "qt": {
+        "time": "2:15.30",
+        "seconds": 135.3
+       }
+      },
+      {
+       "cqt": {
+        "time": "2:14.00",
+        "seconds": 134.0
+       },
+       "qt": {
+        "time": "2:10.00",
+        "seconds": 130.0
+       }
+      }
+     ],
+     "female": [
+      {
+       "cqt": {
+        "time": "2:57.50",
+        "seconds": 177.5
+       },
+       "qt": {
+        "time": "2:55.80",
+        "seconds": 175.8
+       }
+      },
+      {
+       "cqt": {
+        "time": "2:48.50",
+        "seconds": 168.5
+       },
+       "qt": {
+        "time": "2:47.00",
+        "seconds": 167.0
+       }
+      },
+      {
+       "cqt": {
+        "time": "2:41.20",
+        "seconds": 161.2
+       },
+       "qt": {
+        "time": "2:38.40",
+        "seconds": 158.4
+       }
+      },
+      {
+       "cqt": {
+        "time": "2:36.00",
+        "seconds": 156.0
+       },
+       "qt": {
+        "time": "2:33.40",
+        "seconds": 153.4
+       }
+      },
+      {
+       "cqt": {
+        "time": "2:32.50",
+        "seconds": 152.5
+       },
+       "qt": {
+        "time": "2:29.00",
+        "seconds": 149.0
+       }
+      },
+      {
+       "cqt": {
+        "time": "2:27.50",
+        "seconds": 147.5
+       },
+       "qt": {
+        "time": "2:26.00",
+        "seconds": 146.0
+       }
+      },
+      {
+       "cqt": {
+        "time": "2:26.50",
+        "seconds": 146.5
+       },
+       "qt": {
+        "time": "2:24.20",
+        "seconds": 144.2
+       }
+      }
+     ]
+    },
+    {
+     "course": "50m",
+     "male": [
+      {
+       "cqt": {
+        "time": "3:01.10",
+        "seconds": 181.1
+       },
+       "qt": {
+        "time": "2:59.50",
+        "seconds": 179.5
+       }
+      },
+      {
+       "cqt": {
+        "time": "2:53.90",
+        "seconds": 173.9
+       },
+       "qt": {
+        "time": "2:51.90",
+        "seconds": 171.9
+       }
+      },
+      {
+       "cqt": {
+        "time": "2:38.80",
+        "seconds": 158.8
+       },
+       "qt": {
+        "time": "2:36.40",
+        "seconds": 156.4
+       }
+      },
+      {
+       "cqt": {
+        "time": "2:28.40",
+        "seconds": 148.4
+       },
+       "qt": {
+        "time": "2:27.10",
+        "seconds": 147.1
+       }
+      },
+      {
+       "cqt": {
+        "time": "2:23.40",
+        "seconds": 143.4
+       },
+       "qt": {
+        "time": "2:20.70",
+        "seconds": 140.7
+       }
+      },
+      {
+       "cqt": {
+        "time": "2:22.00",
+        "seconds": 142.0
+       },
+       "qt": {
+        "time": "2:20.30",
+        "seconds": 140.3
+       }
+      },
+      {
+       "cqt": {
+        "time": "2:17.60",
+        "seconds": 137.6
+       },
+       "qt": {
+        "time": "2:14.90",
+        "seconds": 134.9
+       }
+      }
+     ],
+     "female": [
+      {
+       "cqt": {
+        "time": "3:01.30",
+        "seconds": 181.3
+       },
+       "qt": {
+        "time": "2:58.00",
+        "seconds": 178.0
+       }
+      },
+      {
+       "cqt": {
+        "time": "2:53.50",
+        "seconds": 173.5
+       },
+       "qt": {
+        "time": "2:52.20",
+        "seconds": 172.2
+       }
+      },
+      {
+       "cqt": {
+        "time": "2:43.60",
+        "seconds": 163.6
+       },
+       "qt": {
+        "time": "2:40.90",
+        "seconds": 160.9
+       }
+      },
+      {
+       "cqt": {
+        "time": "2:38.50",
+        "seconds": 158.5
+       },
+       "qt": {
+        "time": "2:35.90",
+        "seconds": 155.9
+       }
+      },
+      {
+       "cqt": {
+        "time": "2:36.10",
+        "seconds": 156.1
+       },
+       "qt": {
+        "time": "2:34.60",
+        "seconds": 154.6
+       }
+      },
+      {
+       "cqt": {
+        "time": "2:30.10",
+        "seconds": 150.1
+       },
+       "qt": {
+        "time": "2:28.70",
+        "seconds": 148.7
+       }
+      },
+      {
+       "cqt": {
+        "time": "2:30.10",
+        "seconds": 150.1
+       },
+       "qt": {
+        "time": "2:28.70",
+        "seconds": 148.7
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "400m Individual Medley",
+   "distance": 400,
+   "stroke": "Ind Medley",
+   "courses": [
+    {
+     "course": "25m",
+     "male": [
+      {
+       "cqt": {
+        "time": "7:00.00",
+        "seconds": 420.0
+       },
+       "qt": {
+        "time": "6:55.00",
+        "seconds": 415.0
+       }
+      },
+      {
+       "cqt": {
+        "time": "6:24.30",
+        "seconds": 384.3
+       },
+       "qt": {
+        "time": "6:08.80",
+        "seconds": 368.8
+       }
+      },
+      {
+       "cqt": {
+        "time": "5:43.50",
+        "seconds": 343.5
+       },
+       "qt": {
+        "time": "5:38.30",
+        "seconds": 338.3
+       }
+      },
+      {
+       "cqt": {
+        "time": "5:25.70",
+        "seconds": 325.7
+       },
+       "qt": {
+        "time": "5:21.00",
+        "seconds": 321.0
+       }
+      },
+      {
+       "cqt": {
+        "time": "5:14.50",
+        "seconds": 314.5
+       },
+       "qt": {
+        "time": "5:03.80",
+        "seconds": 303.8
+       }
+      },
+      {
+       "cqt": {
+        "time": "4:57.50",
+        "seconds": 297.5
+       },
+       "qt": {
+        "time": "4:53.50",
+        "seconds": 293.5
+       }
+      },
+      {
+       "cqt": {
+        "time": "4:55.00",
+        "seconds": 295.0
+       },
+       "qt": {
+        "time": "4:45.60",
+        "seconds": 285.6
+       }
+      }
+     ],
+     "female": [
+      {
+       "cqt": {
+        "time": "6:33.00",
+        "seconds": 393.0
+       },
+       "qt": {
+        "time": "6:21.70",
+        "seconds": 381.7
+       }
+      },
+      {
+       "cqt": {
+        "time": "6:06.20",
+        "seconds": 366.2
+       },
+       "qt": {
+        "time": "5:59.00",
+        "seconds": 359.0
+       }
+      },
+      {
+       "cqt": {
+        "time": "5:44.30",
+        "seconds": 344.3
+       },
+       "qt": {
+        "time": "5:40.30",
+        "seconds": 340.3
+       }
+      },
+      {
+       "cqt": {
+        "time": "5:34.10",
+        "seconds": 334.1
+       },
+       "qt": {
+        "time": "5:31.70",
+        "seconds": 331.7
+       }
+      },
+      {
+       "cqt": {
+        "time": "5:29.00",
+        "seconds": 329.0
+       },
+       "qt": {
+        "time": "5:21.40",
+        "seconds": 321.4
+       }
+      },
+      {
+       "cqt": {
+        "time": "5:29.70",
+        "seconds": 329.7
+       },
+       "qt": {
+        "time": "5:20.60",
+        "seconds": 320.6
+       }
+      },
+      {
+       "cqt": {
+        "time": "5:29.70",
+        "seconds": 329.7
+       },
+       "qt": {
+        "time": "5:20.60",
+        "seconds": 320.6
+       }
+      }
+     ]
+    },
+    {
+     "course": "50m",
+     "male": [
+      {
+       "cqt": {
+        "time": "7:19.00",
+        "seconds": 439.0
+       },
+       "qt": {
+        "time": "7:04.20",
+        "seconds": 424.2
+       }
+      },
+      {
+       "cqt": {
+        "time": "6:28.90",
+        "seconds": 388.9
+       },
+       "qt": {
+        "time": "6:13.50",
+        "seconds": 373.5
+       }
+      },
+      {
+       "cqt": {
+        "time": "5:48.60",
+        "seconds": 348.6
+       },
+       "qt": {
+        "time": "5:43.50",
+        "seconds": 343.5
+       }
+      },
+      {
+       "cqt": {
+        "time": "5:31.10",
+        "seconds": 331.1
+       },
+       "qt": {
+        "time": "5:26.40",
+        "seconds": 326.4
+       }
+      },
+      {
+       "cqt": {
+        "time": "5:20.00",
+        "seconds": 320.0
+       },
+       "qt": {
+        "time": "5:09.50",
+        "seconds": 309.5
+       }
+      },
+      {
+       "cqt": {
+        "time": "5:12.70",
+        "seconds": 312.7
+       },
+       "qt": {
+        "time": "5:02.50",
+        "seconds": 302.5
+       }
+      },
+      {
+       "cqt": {
+        "time": "5:09.70",
+        "seconds": 309.7
+       },
+       "qt": {
+        "time": "4:51.70",
+        "seconds": 291.7
+       }
+      }
+     ],
+     "female": [
+      {
+       "cqt": {
+        "time": "6:37.50",
+        "seconds": 397.5
+       },
+       "qt": {
+        "time": "6:26.30",
+        "seconds": 386.3
+       }
+      },
+      {
+       "cqt": {
+        "time": "6:11.00",
+        "seconds": 371.0
+       },
+       "qt": {
+        "time": "6:03.90",
+        "seconds": 363.9
+       }
+      },
+      {
+       "cqt": {
+        "time": "5:49.40",
+        "seconds": 349.4
+       },
+       "qt": {
+        "time": "5:45.40",
+        "seconds": 345.4
+       }
+      },
+      {
+       "cqt": {
+        "time": "5:39.30",
+        "seconds": 339.3
+       },
+       "qt": {
+        "time": "5:37.00",
+        "seconds": 337.0
+       }
+      },
+      {
+       "cqt": {
+        "time": "5:34.30",
+        "seconds": 334.3
+       },
+       "qt": {
+        "time": "5:26.80",
+        "seconds": 326.8
+       }
+      },
+      {
+       "cqt": {
+        "time": "5:35.00",
+        "seconds": 335.0
+       },
+       "qt": {
+        "time": "5:26.00",
+        "seconds": 326.0
+       }
+      },
+      {
+       "cqt": {
+        "time": "5:35.00",
+        "seconds": 335.0
+       },
+       "qt": {
+        "time": "5:26.00",
+        "seconds": 326.0
+       }
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}
