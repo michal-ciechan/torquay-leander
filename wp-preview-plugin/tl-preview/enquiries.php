@@ -29,14 +29,33 @@ const TL_ENQUIRY_FORMS = array(
     'general' => array(
         'title'  => 'General enquiry',
         'fields' => array(
-            'name'    => array('Name', true),
-            'email'   => array('Email', true),
-            'phone'   => array('Contact number', false),
-            'subject' => array('Subject', false),
-            'message' => array('Message', true),
+            'name'         => array('Name', true),
+            'email'        => array('Email', true),
+            'phone'        => array('Contact number', false),
+            'swimmer_name' => array("Swimmer's name", false),
+            'gala_name'    => array('Gala', false),
+            'subject'      => array('Subject', false),
+            'message'      => array('Message', true),
         ),
     ),
 );
+
+// Who each enquiry is for (Dom, 2 Dec 2026). The Contact page's "Enquiry type" picks a
+// category of the general form; the membership (trial / joining) form is its own type.
+// Live mail still goes to the Gmail inbox (tl_enquiry_to), because Hotmail drops mail sent
+// straight from SiteGround; its Apps Script forwards each one to the "Routed to" address.
+const TL_ENQUIRY_ROUTES = array(
+    'membership' => array('Trial / joining enquiry', 'torquayleander@hotmail.com'),
+    'existing'   => array('Existing membership enquiry', 'membership.torquayleander@hotmail.com'),
+    'general'    => array('General enquiry', 'chairtorquayleander@outlook.com'),
+    'gala'       => array('Gala enquiry', 'gala.torquayleander@hotmail.com'),
+    'merch'      => array('Merchandise enquiry', 'tristan@sparkworld.co.uk'),
+);
+
+// <input type="date"> posts YYYY-MM-DD, which reads as American month/day order to UK eyes.
+function tl_enquiry_uk_date($val) {
+    return preg_match('/^(\d{4})-(\d{2})-(\d{2})$/', $val, $m) ? "$m[3]/$m[2]/$m[1]" : $val;
+}
 
 function tl_enquiry_to() {
     $to = get_option(TL_ENQUIRY_TO_OPTION);
@@ -89,11 +108,24 @@ function tl_enquiry_receive(WP_REST_Request $req) {
     }
 
     $form   = TL_ENQUIRY_FORMS[$type];
+    $cat    = $type === 'membership' ? 'membership'
+        : (isset($p['category']) && isset(TL_ENQUIRY_ROUTES[(string) $p['category']]) ? (string) $p['category'] : 'general');
+    list($cat_title, $route) = TL_ENQUIRY_ROUTES[$cat];
+    if ($cat === 'gala') { // people often forget to say who a gala change is for
+        foreach (array('gala_name' => 'Gala', 'swimmer_name' => "Swimmer's name") as $k => $label) {
+            if (trim(isset($p[$k]) ? (string) $p[$k] : '') === '') {
+                return new WP_Error('tl_enquiry_missing', "Please fill in: $label.", array('status' => 400));
+            }
+        }
+    }
     $values = array();
     foreach ($form['fields'] as $name => list($label, $required)) {
         $raw = isset($p[$name]) ? (string) $p[$name] : '';
         $val = $name === 'message' ? sanitize_textarea_field($raw) : sanitize_text_field($raw);
         $val = mb_substr($val, 0, $name === 'message' ? 5000 : 200);
+        if ($name === 'date_of_birth') {
+            $val = tl_enquiry_uk_date($val);
+        }
         if ($required && $val === '') {
             return new WP_Error('tl_enquiry_missing', "Please fill in: $label.", array('status' => 400));
         }
@@ -106,7 +138,7 @@ function tl_enquiry_receive(WP_REST_Request $req) {
     set_transient($limit, $count + 1, HOUR_IN_SECONDS);
 
     $who     = $type === 'membership' ? $values['Name of swimmer'] : $values['Name'];
-    $subject = $form['title'] . ': ' . $who;
+    $subject = $cat_title . ': ' . $who;
     if ($type === 'general' && $values['Subject'] !== '') {
         $subject .= ' - ' . $values['Subject'];
     }
@@ -122,8 +154,9 @@ function tl_enquiry_receive(WP_REST_Request $req) {
         }
     }
     $page = isset($p['page']) ? esc_url_raw((string) $p['page']) : '';
-    $body = 'New ' . strtolower($form['title']) . " from the website.\n\n" . implode("\n", $lines)
-        . "\n\n--\nSent from " . ($page !== '' ? $page : home_url('/')) . "\nReply to this email to answer $who directly.\n";
+    $body = 'New ' . strtolower($cat_title) . " from the website.\n\n" . implode("\n", $lines)
+        . "\n\n--\nSent from " . ($page !== '' ? $page : home_url('/')) . "\nReply to this email to answer $who directly.\n"
+        . "Routed to: $route\n";
 
     $sent = wp_mail($preview ? tl_enquiry_preview_to() : tl_enquiry_to(), $subject, $body, array(
         'Content-Type: text/plain; charset=UTF-8',

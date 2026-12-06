@@ -16,7 +16,8 @@ When asked for "the URL", always give **both** the local and the public URL:
 
 - Every `form[data-enquiry="membership|general"]` is posted by the handler in `BaseLayout.astro` to `https://torquayleander.co.uk/wp-json/tl/v1/enquiry` (`wp-preview-plugin/tl-preview/enquiries.php`). The plugin emails it and keeps a private copy under WP admin > Enquiries.
 - Recipients are set in WP Settings > TL Preview, not in code: live forms go to `enquiries.torquayleander@gmail.com`; `/preview/` and local dev send `channel=preview` to the separate preview address, with "[Preview]" in the subject.
-- Hotmail silently drops mail sent straight from SiteGround, so live enquiries go to that Gmail first. An Apps Script there ("Website enquiry forwarder", 5-minute trigger) re-sends each one to the club Hotmail with Reply-To set to the sender. Gmail forwarding itself wasn't available on the new account. Credentials: Bitwarden item "Torquay Leander Enquiries Gmail".
+- Hotmail silently drops mail sent straight from SiteGround, so live enquiries go to that Gmail first. An Apps Script there ("Website enquiry forwarder", 5-minute trigger) re-sends each one with Reply-To set to the sender. Gmail forwarding itself wasn't available on the new account. Credentials: Bitwarden item "Torquay Leander Enquiries Gmail" (signed in as `authuser=2` in the CDP Edge profile).
+- **Routing (plugin 1.5.0, Dec 2026):** the Contact page's required "Enquiry type" sets `category` (membership / existing / general / gala / merch). The plugin's `TL_ENQUIRY_ROUTES` ends each email with `Routed to: <address>`; the Apps Script forwards to that address (only if it's in its own `ROUTES` allow-list, else the club Hotmail) plus a copy to Mike. Change an address in **both** places.
 
 ## Branches
 

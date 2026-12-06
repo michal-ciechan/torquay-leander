@@ -2,7 +2,7 @@
 /**
  * Plugin Name: TL Preview
  * Description: Serves the new Torquay Leander site (built on GitHub Pages) on this domain: /preview/ is the work-in-progress build, /rc/ the signed-off release candidate, and with "Serve the new site" on (Settings > TL Preview) the release candidate also answers at the root. WordPress keeps wp-admin, logins, the REST API and any URL the new site does not have. Also receives the enquiry forms and emails them to the club. Deactivate to remove.
- * Version: 1.4.1
+ * Version: 1.5.0
  * Author: Mike Ciechan
  * Requires PHP: 7.4
  */
