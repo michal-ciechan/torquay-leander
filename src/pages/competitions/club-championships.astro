@@ -413,10 +413,11 @@ const ageGroups =['7 years &amp; under', '8–9 years', '10–11 years', '12–1
 
   .faq { background: #f8fafc; padding: 64px 5vw; }
   .faq-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 18px; }
-  .faq-card { background: #fff; border: 1.5px solid var(--border); border-radius: 14px; padding: 24px 22px; }
-  .faq-icon { font-size: 1.6rem; display: block; margin-bottom: 12px; }
-  .faq-card h3 { font-size: 0.95rem; font-weight: 800; color: var(--text); margin-bottom: 6px; }
-  .faq-card p { color: var(--muted); font-size: 0.83rem; line-height: 1.6; margin: 0; }
+  .faq-card { background: #fff; border: 1.5px solid var(--border); border-radius: 14px; padding: 24px 22px;
+    display: grid; grid-template-columns: auto 1fr; align-items: center; align-content: start; column-gap: 12px; }
+  .faq-icon { font-size: 1.6rem; line-height: 1; width: 2rem; text-align: center; }
+  .faq-card h3 { font-size: 0.95rem; font-weight: 800; color: var(--text); margin: 0; }
+  .faq-card p { grid-column: 1 / -1; margin-top: 10px !important; color: var(--muted); font-size: 0.83rem; line-height: 1.6; margin: 0; }
   .faq-card a { color: var(--red); font-weight: 700; text-decoration: none; }
   .faq-card a:hover { text-decoration: underline; }
 

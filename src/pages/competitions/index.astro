@@ -23,28 +23,38 @@ const months = programmeByMonth();
     <div class="sub-cards">
       <a class="sub-card" href={`${base}/competitions/club-championships/`}>
         <span class="sub-icon">🏅</span>
-        <strong>Club Championships</strong>
-        <span>Internal club championship meet</span>
+        <span class="sub-body">
+          <strong>Club Championships</strong>
+          <span class="sub-desc">Internal club championship meet</span>
+        </span>
       </a>
       <a class="sub-card" href={`${base}/competitions/ribbon-gala/`}>
         <span class="sub-icon">🎀</span>
-        <strong>Ribbon Gala</strong>
-        <span>First competition experience</span>
+        <span class="sub-body">
+          <strong>Ribbon Gala</strong>
+          <span class="sub-desc">First competition experience</span>
+        </span>
       </a>
       <a class="sub-card" href={`${base}/competitions/devon-times/`}>
         <span class="sub-icon">⏱️</span>
-        <strong>Devon Qualifying Times</strong>
-        <span>2027 County consideration times</span>
+        <span class="sub-body">
+          <strong>Devon Qualifying Times</strong>
+          <span class="sub-desc">2027 County consideration times</span>
+        </span>
       </a>
       <a class="sub-card" href={`${base}/competitions/regional-times/`}>
         <span class="sub-icon">🎯</span>
-        <strong>Regional Qualifying Times</strong>
-        <span>2027 South West QTs &amp; CQTs</span>
+        <span class="sub-body">
+          <strong>Regional Qualifying Times</strong>
+          <span class="sub-desc">2027 South West QTs &amp; CQTs</span>
+        </span>
       </a>
       <a class="sub-card" href={`${base}/competitions/competition-guide/`}>
         <span class="sub-icon">📖</span>
-        <strong>Competition Guide</strong>
-        <span>What to expect at your first meet</span>
+        <span class="sub-body">
+          <strong>Competition Guide</strong>
+          <span class="sub-desc">What to expect at your first meet</span>
+        </span>
       </a>
     </div>
   </div>
@@ -115,15 +125,16 @@ const months = programmeByMonth();
   .inner { max-width: 1200px; margin: 0 auto; }
   .sub-cards { display: grid; grid-template-columns: repeat(5, 1fr); gap: 16px; }
   .sub-card {
-    display: flex; flex-direction: column; align-items: flex-start; gap: 6px;
-    border: 1.5px solid var(--border); border-radius: 14px; padding: 22px 20px;
+    display: flex; flex-direction: row; align-items: center; gap: 14px;
+    border: 1.5px solid var(--border); border-radius: 14px; padding: 18px 18px;
     text-decoration: none; color: inherit; transition: all 0.2s;
   }
   .sub-card:hover { border-color: var(--red); box-shadow: 0 8px 28px rgba(220,38,38,0.1); transform: translateY(-3px); }
   .sub-card.active { border-color: var(--red); background: var(--red-light); }
-  .sub-icon { font-size: 1.6rem; margin-bottom: 4px; }
+  .sub-icon { font-size: 2rem; line-height: 1; flex-shrink: 0; width: 2.4rem; text-align: center; }
+  .sub-body { display: flex; flex-direction: column; gap: 4px; min-width: 0; }
   .sub-card strong { font-size: 0.95rem; font-weight: 800; color: var(--text); }
-  .sub-card span { font-size: 0.8rem; color: var(--muted); line-height: 1.5; }
+  .sub-desc { font-size: 0.8rem; color: var(--muted); line-height: 1.5; }
 
   .trophy-banner { background: linear-gradient(135deg, var(--red-dark), var(--red)); padding: 28px 5vw; }
   .trophy-row { display: flex; align-items: stretch; justify-content: space-around; gap: 24px; flex-wrap: wrap; }

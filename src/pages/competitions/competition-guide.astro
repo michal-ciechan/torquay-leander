@@ -469,10 +469,11 @@ const handyLinks = [
 
   .strokes { background: #fff; padding: 64px 5vw; }
   .stroke-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 18px; margin-top: 24px; }
-  .stroke-card { background: #f8fafc; border: 1.5px solid var(--border); border-radius: 16px; padding: 26px 22px; }
-  .stroke-icon { font-size: 1.8rem; display: block; margin-bottom: 12px; }
-  .stroke-card strong { display: block; font-size: 1rem; font-weight: 800; color: var(--text); margin-bottom: 8px; }
-  .stroke-card p { color: var(--muted); font-size: 0.84rem; line-height: 1.65; margin: 0; }
+  .stroke-card { background: #f8fafc; border: 1.5px solid var(--border); border-radius: 16px; padding: 26px 22px;
+    display: grid; grid-template-columns: auto 1fr; align-items: center; align-content: start; column-gap: 12px; }
+  .stroke-icon { font-size: 1.8rem; line-height: 1; width: 2.2rem; text-align: center; }
+  .stroke-card strong { display: block; font-size: 1rem; font-weight: 800; color: var(--text); }
+  .stroke-card p { grid-column: 1 / -1; margin-top: 10px !important; color: var(--muted); font-size: 0.84rem; line-height: 1.65; margin: 0; }
 
   .roles { background: #f8fafc; padding: 64px 5vw; }
   .volunteer-note {
@@ -514,15 +515,16 @@ const handyLinks = [
   .role-card {
     background: #fff; border: 1.5px solid var(--border); border-radius: 16px;
     padding: 26px 24px; transition: all 0.2s;
+    display: grid; grid-template-columns: auto 1fr; align-items: center; align-content: start; column-gap: 14px;
   }
   .role-card:hover { border-color: var(--red); transform: translateY(-2px); box-shadow: 0 10px 30px rgba(220,38,38,0.08); }
   .role-icon {
     display: flex; align-items: center; justify-content: center;
     width: 48px; height: 48px; border-radius: 12px; background: var(--red-light);
-    font-size: 1.4rem; margin-bottom: 14px;
+    font-size: 1.4rem;
   }
-  .role-card strong { display: block; font-size: 1rem; font-weight: 800; color: var(--text); margin-bottom: 8px; }
-  .role-card p { color: var(--muted); font-size: 0.88rem; line-height: 1.7; margin: 0; }
+  .role-card strong { display: block; font-size: 1rem; font-weight: 800; color: var(--text); }
+  .role-card p { grid-column: 1 / -1; margin-top: 12px !important; color: var(--muted); font-size: 0.88rem; line-height: 1.7; margin: 0; }
 
   .bring { background: #fff; padding: 64px 5vw; }
   .kit-list { list-style: none; padding: 0; margin: 20px 0 0; display: grid; grid-template-columns: 1fr 1fr; gap: 10px 24px; max-width: 900px; }
