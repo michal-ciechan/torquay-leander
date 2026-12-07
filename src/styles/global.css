@@ -572,6 +572,8 @@ footer {
   .footer-grid { grid-template-columns: 1fr 1fr; gap: 32px; }
   .footer-brand { grid-column: span 2; }
   .footer-grid > * { min-width: 0; }
+  /* Swimming (the long list) spans two rows on the right, so Contact sits straight under Club. */
+  .footer-grid > :nth-child(3) { grid-row: span 2; }
   .footer-bottom { flex-direction: column; align-items: flex-start; }
 
   section, .section { padding-left: 20px !important; padding-right: 20px !important; }
