@@ -10,7 +10,8 @@
   --border: #e5e7eb;
 }
 * { margin: 0; padding: 0; box-sizing: border-box; }
-html { scroll-behavior: smooth; }
+/* Black behind the page, so iOS overscroll below the (black) footer isn't white; body stays white. */
+html { scroll-behavior: smooth; background: var(--black); }
 body { font-family: 'Segoe UI', system-ui, sans-serif; color: var(--text); background: #fff; padding-top: 70px; }
 
 /* NAV */
@@ -570,6 +571,7 @@ footer {
   .join-map-embed { min-height: 260px; }
   .footer-grid { grid-template-columns: 1fr 1fr; gap: 32px; }
   .footer-brand { grid-column: span 2; }
+  .footer-grid > * { min-width: 0; }
   .footer-bottom { flex-direction: column; align-items: flex-start; }
 
   section, .section { padding-left: 20px !important; padding-right: 20px !important; }
