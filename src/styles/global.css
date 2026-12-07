@@ -99,18 +99,20 @@ nav {
 .hero-badges { display: flex; flex-wrap: wrap; align-items: center; gap: 10px; margin-bottom: 24px; }
 .hero-badges .hero-badge { margin: 0; }
 .award-badge { background: rgba(250,204,21,0.14); border-color: rgba(250,204,21,0.45); color: #fde047;
-  gap: 10px; padding: 7px 16px 7px 13px; border-radius: 14px; letter-spacing: 1px; }
+  gap: 10px; padding: 7px 16px 7px 13px; border-radius: 14px; letter-spacing: 0.08em; }
 .award-badge svg { flex-shrink: 0; }
-.award-text { display: flex; flex-direction: column; line-height: 1.3; }
+.award-badge { max-width: 100%; box-sizing: border-box; }
+.award-text { display: flex; flex-direction: column; line-height: 1.3; min-width: 0; }
+/* The title line never wraps; a script on the home page shrinks the badge text until it fits. */
+.award-text > span:first-child { white-space: nowrap; }
 .award-years { color: #fff; font-size: 0.95em; letter-spacing: 1.5px; }
 @media (max-width: 600px) {
   .hero-badges { margin-bottom: 22px; }
-  .award-badge { letter-spacing: 0.5px; font-size: 0.72rem; padding: 7px 13px 7px 11px; }
+  .award-badge { letter-spacing: 0.04em; font-size: 0.72rem; padding: 7px 13px 7px 11px; }
 }
 @media (max-width: 420px) {
-  .award-badge { font-size: min(0.64rem, 2.6vw); letter-spacing: 0.1px; padding: 7px 11px 7px 9px; gap: 8px; }
+  .award-badge { font-size: min(0.64rem, 2.6vw); letter-spacing: 0.01em; padding: 7px 11px 7px 9px; gap: 8px; }
   .award-badge svg { width: 18px; height: 18px; }
-  .award-text > span:first-child { white-space: nowrap; }
   .award-years { letter-spacing: 1px; }
 }
 .hero h1 {
